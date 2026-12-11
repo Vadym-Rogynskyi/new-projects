@@ -1,13 +1,14 @@
+import {galleryArtwork} from './gallery-collection.mjs';
 import {scenarioArtwork} from './scenarios.mjs?v=gallery';
-import {collections} from './labs.mjs?v=300';
-import {draw} from './lab-view.mjs?v=gallery';
+import {collections} from './labs.mjs?v=400';
+import {draw} from './lab-view.mjs?v=400';
 
 const palette=['#ffd071','#a9ecab','#82ddb8','#8edeff','#9cb8ff','#bbacff','#f4a7e6','#ffa291','#ffbb87','#f0de9a'];
 const clamp=x=>Math.max(0,Math.min(1,x));
 const clean=n=>new Intl.NumberFormat('en',{maximumSignificantDigits:4}).format(n);
 
 export function paintPreview(canvas,lab,value){
-  const art=scenarioArtwork.get(lab[0]), result=lab[11](value);
+  const art=galleryArtwork.get(lab[0])??scenarioArtwork.get(lab[0]), result=lab[11](value);
   if(!art){draw(canvas,result,lab[2],false);return;}
   const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2);
   if(!w||!h)return;
@@ -34,9 +35,86 @@ export function paintPreview(canvas,lab,value){
   const label=(s,x,y,tone=muted)=>{ctx.fillStyle=tone;ctx.font='600 10px system-ui';ctx.fillText(s,x,y);};
   const count=(n,fn)=>Array.from({length:n},(_,i)=>fn(i));
   const norm=clamp((value-lab[5])/(lab[6]-lab[5]));
-  for(let x=19;x<240;x+=16)for(let y=11;y<112;y+=16)ring(x,y,.7,'#a9bbcd42',true);
+  const motif=art.i%4;
+  if(motif===0){
+    for(let x=19;x<240;x+=16)for(let y=11;y<112;y+=16)ring(x,y,.7,'#a9bbcd42',true);
+  }else if(motif===1){
+    [28,46,64,82].forEach(r=>ring(120,60,r,'#839db526'));
+  }else if(motif===2){
+    for(let i=-3;i<12;i++)line([[i*22,0],[i*22+87,130]],'#83a9c12b',1);
+  }else{
+    rect(17,17,206,88,'#09111f55');
+    line([[20,101],[20,20],[44,20]],faint);
+    line([[196,101],[220,101],[220,78]],faint);
+  }
 
   switch(art.family){
+    case 'focus-bench': {
+      const lens=113,screen=142+norm*56,object=43-art.i*2;
+      rect(lens-2,21,4,73,accent);
+      rect(screen,29,5,65,muted);
+      line([[20,62],[220,62]],faint,1);
+      line([[object,40],[lens,40],[screen,82]],accent);
+      line([[object,40],[lens,62],[screen,82]],'#f5c78c',1.25);
+      line([[object,63],[object,40],[object-4,46]],accent,3);
+      label(k+' cm object distance',23,109);break;
+    }
+    case 'aperture-area': {
+      const size=66+art.i*2;
+      rect(120-size/2,60-size/2,size,size,faint);
+      ring(120,60,2+value*32/k,accent,true);
+      [0,1,2,3].forEach(i=>ring(120+(i%2?1:-1)*(size/2-5),60+(i>1?1:-1)*(size/2-5),2,accent,true));
+      label(k+' mm mask width',26,112);break;
+    }
+    case 'tension-strip': {
+      const half=6+Math.sqrt(k)*2;
+      rect(56,60-half,128,half*2,accent);
+      rect(41,35,16,50,faint);rect(183,35,16,50,faint);
+      line([[45,60],[22-norm*7,60],[29,54]],accent,2);
+      line([[196,60],[218+norm*7,60],[211,54]],accent,2);
+      label(k+' mm² section',28,111);break;
+    }
+    case 'elastic-extension':
+      line([[38,60],[55,60],...count(20,i=>[55+i*(5+norm*2.3),60+(i%2?-18:18)]),[194+norm*8,60]],accent,3);
+      rect(25,30,10,60,faint);
+      label(k+' N/mm stiffness',29,107);break;
+    case 'courtyard-plan': {
+      const width=89+3*k,opening=10+value*4;
+      rect(120-width/2,29,width,62,faint);
+      rect(120-opening/2,43,opening,34,'#111d2e');
+      line([[120-width/2,29],[120+width/2,29],[120+width/2,91],[120-width/2,91],[120-width/2,29]],accent);
+      label(k+' m building width',34,109);break;
+    }
+    case 'row-capacity': {
+      const rows=Math.min(16,result.value);
+      count(rows,i=>count(5,j=>rect(32+i*(172/rows),34+j*11,172/rows*.65,7,accent)));
+      label(k+' m usable depth',32,105);break;
+    }
+    case 'parallel-desks': {
+      const step=177/k;
+      count(k,i=>{const x=31+i*step;rect(x,43,step*.74,34,faint);rect(x,72-norm*23,step*.74,5,accent);ring(x+step*.35,33,3,accent,true);});
+      label(k+' active desks',26,105);break;
+    }
+    case 'shift-overlap': {
+      rect(31,37,k*11,14,accent);
+      rect(31+value*11,63,66,14,'#93d6ef');
+      rect(31+value*11,55,result.value*11,4,'#ffffff');
+      label(k+' h first shift',30,104);break;
+    }
+    case 'mean-precision': {
+      const spread=5+norm*75;
+      count(15,i=>{const phase=(i*2.3999+art.i)*2;ring(120+Math.sin(phase)*spread,58+Math.cos(phase)*29,2.5,accent,true);});
+      line([[120,23],[120,93]],faint);
+      label('σ = '+k,30,106);break;
+    }
+    case 'offset-gauge': {
+      const pointer=31+value*1.75;
+      line([[31,73],[207,73]],accent,2);
+      count(11,i=>line([[31+i*17.5,68],[31+i*17.5,78]],faint));
+      line([[pointer,37],[pointer,65]],accent,3);
+      line([[pointer-k*1.75,47],[pointer-k*1.75,65]],'#a1d9ff',2);
+      label(k+' zero offset',30,106);break;
+    }
     case 'battery-duration': {
       const modules=art.i+2, step=136/modules;
       line([[44,36],[194,36],[194,85],[44,85],[44,36]]);

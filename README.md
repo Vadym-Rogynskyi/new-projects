@@ -1,6 +1,6 @@
 # New Projects
 
-A gallery of 300 interactive projects across 29 topics. The ten original mechanical exhibits use perspective 3D models. The 290 additional labs include waveforms, heatmaps, parametric drawings, node diagrams, color studies, distributions, comparison plots and business scenario charts.
+A gallery of 400 interactive projects across 34 topics. The ten original mechanical exhibits use perspective 3D models. The 390 additional labs include waveforms, heatmaps, parametric drawings, node diagrams, color studies, distributions, comparison plots and business scenario charts.
 
 Each new lab has a calculated readout, presets, an automated parameter sweep and a URL that can reopen a selected setting. Business exhibits use illustrative inputs.
 

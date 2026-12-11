@@ -1,12 +1,13 @@
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {exhibits} from './models.mjs';
+import {galleryArtwork} from './gallery-collection.mjs';
 import {collections,labs,references} from './labs.mjs';
 
 const structure=(title,desc,prefix,body,content,scripts=['app.mjs'])=>`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title} | New Projects</title><meta name="description" content="${desc}">
 <meta property="og:title" content="${title} | New Projects"><meta property="og:description" content="${desc}">
-<link rel="stylesheet" href="${prefix}style.css?v=${prefix?'300':'gallery'}"></head>
+<link rel="stylesheet" href="${prefix}style.css?v=${prefix?'300':'400'}"></head>
 <body ${body}><header><a class="brand" href="${prefix}index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="${prefix}index.html#exhibits">All exhibits</a></header>
 <main>${content}</main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
 ${scripts.map(script=>`<script type="module" src="${prefix}${script}"></script>`).join('')}</body></html>`;
@@ -30,15 +31,21 @@ const gallery=Object.entries(allCollections).map(([id,[title,color,format]])=>se
 const options=Object.entries(allCollections).map(([id,[title]])=>`<option value="${id}">${title}</option>`).join('');
 const count=exhibits.length+labs.length;
 const description=`Explore ${count} interactive projects across science, design and business.`;
-writeFileSync('index.html',structure('Project Gallery',description,'','class="catalogue"',`<section class="home-hero"><div><h1>New Projects</h1><p>${description} Open a quick preview to run a model or explore its full project page.</p><a class="cta" href="#exhibits">Explore ${count} projects</a></div>
+writeFileSync('index.html',structure('Project Gallery',description,'','class="catalogue"',`<section class="home-hero"><div><h1>New Projects</h1><p>${description} Run a quick experiment or compare two projects side by side.</p><a class="cta" href="#exhibits">Explore ${count} projects</a></div>
 <div class="hero-installation" aria-hidden="true"><canvas class="hero-primary" data-model="four-bar"></canvas><canvas class="hero-field" data-lab-preview="two-source-field"></canvas><canvas class="hero-hues" data-lab-preview="hue-steps"></canvas></div></section>
 <section id="exhibits"><div class="filters"><label>Find a project<input id="project-search" type="search" placeholder="Search projects"></label><label>Topic<select id="project-category"><option value="all">All topics</option>${options}</select></label><output id="search-count" role="status">${count} of ${count} projects</output><label class="saved-filter"><input id="saved-only" type="checkbox"> Saved only</label><button id="random-project" class="secondary">Surprise me</button></div>
+<div class="gallery-actions"><label for="thumbnail-mode">Gallery view</label><select id="thumbnail-mode"><option value="illustrations">Illustrations</option><option value="charts">Model charts</option></select><button id="compare-projects" class="secondary">Compare projects</button></div>
 <p id="no-projects" hidden>No projects match. Try a different search or topic.</p>${gallery}</section>
 <dialog id="quick-preview" aria-labelledby="preview-title">
 <div class="preview-head"><div><h2 id="preview-title"></h2><p id="preview-description"></p></div><button class="secondary" id="preview-close" autofocus>Close</button></div>
 <canvas id="preview-model" aria-hidden="true"></canvas>
 <div class="preview-controls"><label class="control" for="preview-value"><span id="preview-label"></span><output id="preview-setting"></output><input id="preview-value" type="range"></label><div class="preview-readout"><span id="preview-metric"></span><output id="preview-result"></output></div></div>
-<div class="tool-actions"><button id="preview-play">Auto sweep</button><button class="secondary" id="preview-reset">Reset</button><label id="preview-chart-option"><input id="preview-chart" type="checkbox"> Show chart</label><a class="cta" id="preview-open" href="#exhibits">Open full project</a></div></dialog>`,['project-tools.mjs?v=300','app.mjs','lab-view.mjs?v=gallery','gallery-preview.mjs?v=gallery']));
+<div class="tool-actions"><button id="preview-play">Auto sweep</button><button class="secondary" id="preview-reset">Reset</button><label id="preview-chart-option"><input id="preview-chart" type="checkbox"> Show chart</label><button class="secondary" id="preview-compare">Compare this project</button><a class="cta" id="preview-open" href="#exhibits">Open full project</a></div></dialog>
+<dialog id="compare-dialog" aria-labelledby="compare-title">
+<div class="preview-head"><div><h2 id="compare-title">Compare projects</h2><p>Adjust each input or sweep both across their own ranges.</p></div><button class="secondary" id="compare-close" autofocus>Close</button></div>
+<div class="compare-grid">${['a','b'].map(key=>`<section class="compare-side"><label for="compare-${key}">Project ${key.toUpperCase()}</label><select id="compare-${key}"></select><canvas id="compare-canvas-${key}" aria-hidden="true"></canvas>
+<label class="control" for="compare-value-${key}"><span id="compare-input-${key}"></span><input id="compare-value-${key}" type="range"></label><output id="compare-result-${key}"></output><a id="compare-open-${key}">Open project</a></section>`).join('')}</div>
+<button id="compare-run">Sweep both</button></dialog>`,['project-tools.mjs?v=400','app.mjs','lab-view.mjs?v=400','gallery-preview.mjs?v=400','compare-gallery.mjs?v=400']));
 
 for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exhibits){
   const navigation=exhibits.map(([slug,name])=>`<a href="../${slug}/" ${slug===id?'aria-current="page"':''}>${name}</a>`).join('');
@@ -81,5 +88,5 @@ for(const [id,title,category,description,setting,min,max,step,initial,metric,not
 <section class="notes"><div><h2>How it works</h2><p>${notes}</p></div><div><p>${category==='business'?'Illustrative scenario with invented inputs.':'Interactive model using the assumptions shown here.'}</p>${source?`<p><a href="${source[1]}">${source[0]}</a></p>`:''}</div></section>
 ${projectTools}<nav aria-label="Explore related projects">${navigation}</nav>`;
   mkdirSync(id,{recursive:true});
-  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,['lab-view.mjs?v=300','project-tools.mjs?v=300']));
+  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,galleryArtwork.has(id)?['lab-view.mjs?v=400','project-tools.mjs?v=400']:['lab-view.mjs?v=300','project-tools.mjs?v=300']));
 }

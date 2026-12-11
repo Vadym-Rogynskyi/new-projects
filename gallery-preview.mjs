@@ -1,6 +1,6 @@
-import {paintPreview} from './gallery-art.mjs';
-import {labs,collections} from './labs.mjs?v=300';
-import {draw} from './lab-view.mjs?v=gallery';
+import {paintPreview} from './gallery-art.mjs?v=400';
+import {labs,collections} from './labs.mjs?v=400';
+import {draw} from './lab-view.mjs?v=400';
 import {exhibits,solve,turn} from './models.mjs';
 import {render} from './scene.mjs';
 
@@ -11,16 +11,18 @@ const play=get('preview-play'), open=get('preview-open'), chart=get('preview-cha
 const format=new Intl.NumberFormat('en',{maximumSignificantDigits:5});
 let lab,mechanism,frame=0;
 
-const resizeCards=new ResizeObserver(entries=>{
-  for(const {target} of entries){
-    const model=labsById.get(target.dataset.art);
-    paintPreview(target,model,model[8]);
-  }
-});
+const mode=get('thumbnail-mode'), visible=new Set();
+function paintCard(target){
+  const model=labsById.get(target.dataset.art);
+  if(mode.value==='charts')draw(target,model[11](model[8]),model[2],true);
+  else paintPreview(target,model,model[8]);
+}
+const resizeCards=new ResizeObserver(entries=>entries.forEach(({target})=>paintCard(target)));
+mode.onchange=()=>visible.forEach(paintCard);
 const enter=new IntersectionObserver(entries=>{
   for(const {target,isIntersecting} of entries){
-    if(isIntersecting)resizeCards.observe(target);
-    else resizeCards.unobserve(target);
+    if(isIntersecting){visible.add(target);resizeCards.observe(target);paintCard(target);}
+    else{visible.delete(target);resizeCards.unobserve(target);}
   }
 },{rootMargin:'190px'});
 document.querySelectorAll('canvas[data-art]').forEach(tile=>enter.observe(tile));

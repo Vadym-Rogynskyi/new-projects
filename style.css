@@ -132,3 +132,15 @@ footer{margin:30px auto 0;padding:20px 0 30px;border-top:1px solid var(--line)}
 #preview-chart-option{display:flex;gap:5px;align-items:center;font-size:.84rem}
 #preview-open{margin-left:auto}
 @media(max-width:520px){#quick-preview{padding:13px}.preview-controls{gap:10px}.catalogue .gallery-tile canvas{height:112px}#preview-open{margin-left:0}}
+.gallery-actions{display:flex;gap:10px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:.84rem;color:var(--muted);flex-wrap:wrap}
+.gallery-actions select,.compare-side select{padding:7px;background:#102033;color:var(--ink);border:1px solid #4d677b;font:inherit}
+.gallery-actions button{margin-left:auto}
+#compare-dialog{width:min(940px,calc(100% - 22px));max-height:calc(100% - 22px);padding:19px;background:#152536;color:var(--ink);border:1px solid var(--accent);box-shadow:0 25px 85px #030914bc}
+#compare-dialog::backdrop{background:#061223c9;backdrop-filter:blur(4px)}
+.compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:8px 0 14px}
+.compare-side{display:grid;gap:8px;border:1px solid #4d677b;padding:10px;min-width:0}
+.compare-side select{width:100%}
+.compare-side canvas{display:block;width:100%;height:clamp(145px,29vh,255px);background:#102033}
+.compare-side output{color:var(--accent);font-variant-numeric:tabular-nums}
+.compare-side a{font-size:.85rem;color:var(--muted)}
+@media(max-width:550px){.compare-grid{grid-template-columns:1fr}.compare-side canvas{height:140px}.gallery-actions button{margin-left:0}}
