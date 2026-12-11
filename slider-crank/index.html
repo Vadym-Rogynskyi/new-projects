@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slider Crank | New Projects</title><meta name="description" content="Convert a shaft turn into a piston stroke.">
+<meta property="og:title" content="Slider Crank | New Projects"><meta property="og:description" content="Convert a shaft turn into a piston stroke.">
+<link rel="stylesheet" href="../style.css"></head>
+<body data-exhibit="slider-crank" style="--accent:#f5b66b"><header><a class="brand" href="../index.html"><span aria-hidden="true">⚙</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><section class="intro"><h1>Slider Crank</h1><p>Convert a shaft turn into a piston stroke.</p></section>
+<section class="station" aria-label="Interactive mechanism">
+<div class="viewport"><canvas id="machine" aria-label="Slider Crank in 3D. Drag to rotate, or use the View button for a straight-on angle."></canvas><button class="secondary" id="view">Toggle front view</button></div>
+<div class="panel">
+<div class="controls"><button id="toggle">Play</button><button id="reset" class="secondary">Reset</button></div>
+<label class="control" for="phase">Cycle angle <output id="degrees">0°</output><input id="phase" type="range" min="0" max="360" step="1" value="0"></label>
+<label class="control" for="parameter">Rod length <output id="setting">2.5 u</output><input id="parameter" type="range" min="1.35" max="3.4" step=".01" value="2.5"></label>
+<label class="control" for="speed">Playback speed <output id="rate">1×</output><input id="speed" type="range" min=".25" max="3" step=".25" value="1"></label>
+<div class="measure">Slider position<output id="reading" aria-live="off">0 u</output></div>
+<div><canvas id="curve" aria-label="Slider position over one cycle"></canvas><div class="axis"><span>0°</span><span>180°</span><span>360°</span></div></div>
+<div class="limits">Cycle range <output id="bounds"></output></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The offset of the slider from its pivot is r cos θ + √(L² − r² sin² θ). Increasing rod length makes the motion closer to a cosine. Stroke stays at 2r.</p></div><div><p>Idealized geometry. The symbol u denotes a model length unit.</p><p><a href="https://www.cs.cmu.edu/~rapidproto/mechanisms/">Carnegie Mellon University reference</a></p></div></section>
+<nav aria-label="Other mechanisms"><a href="../slider-crank/" aria-current="page">Slider Crank</a><a href="../scotch-yoke/" >Scotch Yoke</a><a href="../four-bar/" >Four-Bar Linkage</a><a href="../geneva/" >Geneva Drive</a><a href="../trammel/" >Elliptic Trammel</a><a href="../quick-return/" >Quick Return</a><a href="../rack/" >Rack and Pinion</a><a href="../cam/" >Cam and Follower</a><a href="../tusi/" >Tusi Couple</a><a href="../belt/" >Belt and Pulleys</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive kinematics collection</footer>
+<script type="module" src="../app.mjs"></script></body></html>

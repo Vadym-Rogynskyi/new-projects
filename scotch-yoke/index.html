@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scotch Yoke | New Projects</title><meta name="description" content="Follow a perfect cosine through a sliding slot.">
+<meta property="og:title" content="Scotch Yoke | New Projects"><meta property="og:description" content="Follow a perfect cosine through a sliding slot.">
+<link rel="stylesheet" href="../style.css"></head>
+<body data-exhibit="scotch-yoke" style="--accent:#ff9790"><header><a class="brand" href="../index.html"><span aria-hidden="true">⚙</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><section class="intro"><h1>Scotch Yoke</h1><p>Follow a perfect cosine through a sliding slot.</p></section>
+<section class="station" aria-label="Interactive mechanism">
+<div class="viewport"><canvas id="machine" aria-label="Scotch Yoke in 3D. Drag to rotate, or use the View button for a straight-on angle."></canvas><button class="secondary" id="view">Toggle front view</button></div>
+<div class="panel">
+<div class="controls"><button id="toggle">Play</button><button id="reset" class="secondary">Reset</button></div>
+<label class="control" for="phase">Cycle angle <output id="degrees">0°</output><input id="phase" type="range" min="0" max="360" step="1" value="0"></label>
+<label class="control" for="parameter">Crank radius <output id="setting">1.1 u</output><input id="parameter" type="range" min="0.45" max="1.6" step=".01" value="1.1"></label>
+<label class="control" for="speed">Playback speed <output id="rate">1×</output><input id="speed" type="range" min=".25" max="3" step=".25" value="1"></label>
+<div class="measure">Yoke position<output id="reading" aria-live="off">0 u</output></div>
+<div><canvas id="curve" aria-label="Yoke position over one cycle"></canvas><div class="axis"><span>0°</span><span>180°</span><span>360°</span></div></div>
+<div class="limits">Cycle range <output id="bounds"></output></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The vertical slot absorbs the pin’s vertical movement. The yoke tracks only the horizontal component r cos θ.</p></div><div><p>Idealized geometry. The symbol u denotes a model length unit.</p><p><a href="https://mechanicalnotebook.com/mechanisms.html">Mechanical Notebook reference</a></p></div></section>
+<nav aria-label="Other mechanisms"><a href="../slider-crank/" >Slider Crank</a><a href="../scotch-yoke/" aria-current="page">Scotch Yoke</a><a href="../four-bar/" >Four-Bar Linkage</a><a href="../geneva/" >Geneva Drive</a><a href="../trammel/" >Elliptic Trammel</a><a href="../quick-return/" >Quick Return</a><a href="../rack/" >Rack and Pinion</a><a href="../cam/" >Cam and Follower</a><a href="../tusi/" >Tusi Couple</a><a href="../belt/" >Belt and Pulleys</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive kinematics collection</footer>
+<script type="module" src="../app.mjs"></script></body></html>

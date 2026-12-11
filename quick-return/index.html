@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quick Return | New Projects</title><meta name="description" content="See why two strokes can take different amounts of time.">
+<meta property="og:title" content="Quick Return | New Projects"><meta property="og:description" content="See why two strokes can take different amounts of time.">
+<link rel="stylesheet" href="../style.css"></head>
+<body data-exhibit="quick-return" style="--accent:#f4a4db"><header><a class="brand" href="../index.html"><span aria-hidden="true">⚙</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><section class="intro"><h1>Quick Return</h1><p>See why two strokes can take different amounts of time.</p></section>
+<section class="station" aria-label="Interactive mechanism">
+<div class="viewport"><canvas id="machine" aria-label="Quick Return in 3D. Drag to rotate, or use the View button for a straight-on angle."></canvas><button class="secondary" id="view">Toggle front view</button></div>
+<div class="panel">
+<div class="controls"><button id="toggle">Play</button><button id="reset" class="secondary">Reset</button></div>
+<label class="control" for="phase">Cycle angle <output id="degrees">0°</output><input id="phase" type="range" min="0" max="360" step="1" value="0"></label>
+<label class="control" for="parameter">Crank radius <output id="setting">0.8 u</output><input id="parameter" type="range" min="0.25" max="1.15" step=".01" value="0.8"></label>
+<label class="control" for="speed">Playback speed <output id="rate">1×</output><input id="speed" type="range" min=".25" max="3" step=".25" value="1"></label>
+<div class="measure">Lever deviation<output id="reading" aria-live="off">0 °</output></div>
+<div><canvas id="curve" aria-label="Lever deviation over one cycle"></canvas><div class="axis"><span>0°</span><span>180°</span><span>360°</span></div></div>
+<div class="limits">Cycle range <output id="bounds"></output></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>A pin on a constant-speed crank slides along a pivoted lever. The two extremes occur when the lever is tangent to the pin circle. The short input arc takes less time than the long one.</p></div><div><p>Idealized geometry. The symbol u denotes a model length unit.</p><p><a href="https://mechanicalnotebook.com/mechanisms.html">Mechanical Notebook reference</a></p></div></section>
+<nav aria-label="Other mechanisms"><a href="../slider-crank/" >Slider Crank</a><a href="../scotch-yoke/" >Scotch Yoke</a><a href="../four-bar/" >Four-Bar Linkage</a><a href="../geneva/" >Geneva Drive</a><a href="../trammel/" >Elliptic Trammel</a><a href="../quick-return/" aria-current="page">Quick Return</a><a href="../rack/" >Rack and Pinion</a><a href="../cam/" >Cam and Follower</a><a href="../tusi/" >Tusi Couple</a><a href="../belt/" >Belt and Pulleys</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive kinematics collection</footer>
+<script type="module" src="../app.mjs"></script></body></html>
