@@ -130,3 +130,7 @@ export const scenarioLabs=families.flatMap(([family,kind,label,min,max,step,init
     method+' '+context(constant)+' All inputs are illustrative.',value=>solve(value,constant)
   ])
 );
+
+export const scenarioArtwork=new Map(families.flatMap(([family,,,,,,,,,examples])=>
+  examples.map(([name,constant],i)=>[family+'-'+slugify(name),{family,constant,i}])
+));

@@ -2,7 +2,7 @@ import {collections,labs} from './labs.mjs?v=300';
 
 const labById=new Map(labs.map(lab=>[lab[0],lab]));
 const colors=['#97eef2','#e9a1b9','#e4d99a'];
-function draw(canvas,model,category,thumb=false){
+export function draw(canvas,model,category,thumb=false){
   const ctx=canvas.getContext('2d');
   const w=canvas.clientWidth,h=canvas.clientHeight;
   if(!w||!h)return;
@@ -214,6 +214,8 @@ if(lab){
         for(const card of group.querySelectorAll('.card')){
           card.hidden=(saved.checked&&card.dataset.saved!=='true')||(category.value!=='all'&&group.dataset.collection!==category.value)
             ||!words.every(word=>card.textContent.toLowerCase().includes(word));
+          const tile=card.closest('.gallery-tile');
+          if(tile)tile.hidden=card.hidden;
           if(!card.hidden)shown++;
         }
         group.hidden=shown===0;
