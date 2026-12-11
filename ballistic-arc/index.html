@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ballistic Arc | New Projects</title><meta name="description" content="Compare the trajectories of an idealized projectile.">
+<meta property="og:title" content="Ballistic Arc | New Projects"><meta property="og:description" content="Compare the trajectories of an idealized projectile.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="ballistic-arc" data-topic="sport" style="--accent:#f4d481"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Sports analytics</a>
+<section class="intro"><h1>Ballistic Arc</h1><p>Compare the trajectories of an idealized projectile.</p></section></div>
+<section class="lab-workbench" aria-label="Trajectories and probabilities">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Ballistic Arc visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Launch angle (degrees)<output id="variable-value">35</output><input id="variable" type="range" min="10" max="75" step="1" value="35"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="10">Low</button><button class="secondary" data-value="35">Default</button><button class="secondary" data-value="75">High</button></div>
+<div class="measure">Horizontal range (m)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Launch and landing heights are equal. Speed is 12 m/s and gravity is 9.81 m/s². Drag and spin are omitted.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../tennis-hold/" >Tennis Hold Probability</a><a href="../ballistic-arc/" aria-current="page">Ballistic Arc</a><a href="../split-clock/" >Split Clock</a><a href="../match-sample/" >Match Sample</a><a href="../interval-session/" >Interval Session</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

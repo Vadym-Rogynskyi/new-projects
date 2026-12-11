@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interval Session | New Projects</title><meta name="description" content="Compare work and recovery time in a six-repeat workout.">
+<meta property="og:title" content="Interval Session | New Projects"><meta property="og:description" content="Compare work and recovery time in a six-repeat workout.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="interval-session" data-topic="sport" style="--accent:#f4d481"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Sports analytics</a>
+<section class="intro"><h1>Interval Session</h1><p>Compare work and recovery time in a six-repeat workout.</p></section></div>
+<section class="lab-workbench" aria-label="Trajectories and probabilities">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Interval Session visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Recovery per repeat (seconds)<output id="variable-value">50</output><input id="variable" type="range" min="15" max="150" step="5" value="50"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="15">Low</button><button class="secondary" data-value="50">Default</button><button class="secondary" data-value="150">High</button></div>
+<div class="measure">Work fraction of total time<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Six repeats each contain 45 seconds of work and the selected recovery, including recovery after the final repeat. Warm-up and cooldown are omitted.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../tennis-hold/" >Tennis Hold Probability</a><a href="../ballistic-arc/" >Ballistic Arc</a><a href="../split-clock/" >Split Clock</a><a href="../match-sample/" >Match Sample</a><a href="../interval-session/" aria-current="page">Interval Session</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

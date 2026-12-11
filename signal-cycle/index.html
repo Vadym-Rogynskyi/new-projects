@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Cycle | New Projects</title><meta name="description" content="Translate a green phase into an ideal intersection capacity.">
+<meta property="og:title" content="Signal Cycle | New Projects"><meta property="og:description" content="Translate a green phase into an ideal intersection capacity.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="signal-cycle" data-topic="cities" style="--accent:#edbb89"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Cities & mobility</a>
+<section class="intro"><h1>Signal Cycle</h1><p>Translate a green phase into an ideal intersection capacity.</p></section></div>
+<section class="lab-workbench" aria-label="Routes and comparisons">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Signal Cycle visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Green time (seconds)<output id="variable-value">42</output><input id="variable" type="range" min="10" max="80" step="1" value="42"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="10">Low</button><button class="secondary" data-value="42">Default</button><button class="secondary" data-value="80">High</button></div>
+<div class="measure">Ideal vehicles per hour<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The signal has a 90-second cycle. With two seconds per vehicle during green, the model yields 20 vehicles per hour for each green second. Startup losses are omitted.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../grid-detour/" >Grid Detour</a><a href="../platform-wait/" >Platform Wait</a><a href="../signal-cycle/" aria-current="page">Signal Cycle</a><a href="../street-modes/" >Street Modes</a><a href="../walking-radius/" >Walking Radius</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

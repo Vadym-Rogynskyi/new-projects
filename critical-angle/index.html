@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Critical Angle | New Projects</title><meta name="description" content="Explore the onset of total internal reflection.">
+<meta property="og:title" content="Critical Angle | New Projects"><meta property="og:description" content="Explore the onset of total internal reflection.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="critical-angle" data-topic="optics" style="--accent:#9fdbff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Light & optics</a>
+<section class="intro"><h1>Critical Angle</h1><p>Explore the onset of total internal reflection.</p></section></div>
+<section class="lab-workbench" aria-label="Rays and intensity">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Critical Angle visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Higher refractive index<output id="variable-value">1.5</output><input id="variable" type="range" min="1.05" max="2.4" step="0.05" value="1.5"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1.05">Low</button><button class="secondary" data-value="1.5">Default</button><button class="secondary" data-value="2.4">High</button></div>
+<div class="measure">Critical angle (degrees)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Light goes from index n into air approximated by index 1. At the critical angle the transmitted ray grazes the boundary, and sin θc = 1/n.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../polarizer-angle/" >Polarizer Angle</a><a href="../mirror-ray/" >Mirror Ray</a><a href="../critical-angle/" aria-current="page">Critical Angle</a><a href="../pinhole-scale/" >Pinhole Scale</a><a href="../light-absorption/" >Light Absorption</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

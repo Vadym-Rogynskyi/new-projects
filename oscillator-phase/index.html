@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oscillator Phase | New Projects</title><meta name="description" content="Plot velocity against position for a harmonic oscillator.">
+<meta property="og:title" content="Oscillator Phase | New Projects"><meta property="og:description" content="Plot velocity against position for a harmonic oscillator.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="oscillator-phase" data-topic="calculus" style="--accent:#b4e1a1"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Calculus in motion</a>
+<section class="intro"><h1>Oscillator Phase</h1><p>Plot velocity against position for a harmonic oscillator.</p></section></div>
+<section class="lab-workbench" aria-label="Functions and phase plots">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Oscillator Phase visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Angular frequency<output id="variable-value">1.25</output><input id="variable" type="range" min="0.25" max="3" step="0.05" value="1.25"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.25">Low</button><button class="secondary" data-value="1.25">Default</button><button class="secondary" data-value="3">High</button></div>
+<div class="measure">Maximum speed for unit amplitude<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Position is cos θ and velocity is −ω sin θ. Their phase-plane path is an ellipse with semiaxes 1 and ω.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../tangent-glide/" >Tangent Glide</a><a href="../area-balance/" >Signed Area</a><a href="../logistic-inflection/" >Logistic Inflection</a><a href="../oscillator-phase/" aria-current="page">Oscillator Phase</a><a href="../harmonic-sum/" >Harmonic Sum</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

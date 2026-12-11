@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harmonic Sum | New Projects</title><meta name="description" content="Build the harmonic sum and compare it with a logarithm.">
+<meta property="og:title" content="Harmonic Sum | New Projects"><meta property="og:description" content="Build the harmonic sum and compare it with a logarithm.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="harmonic-sum" data-topic="calculus" style="--accent:#b4e1a1"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Calculus in motion</a>
+<section class="intro"><h1>Harmonic Sum</h1><p>Build the harmonic sum and compare it with a logarithm.</p></section></div>
+<section class="lab-workbench" aria-label="Functions and phase plots">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Harmonic Sum visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Term count<output id="variable-value">16</output><input id="variable" type="range" min="1" max="64" step="1" value="16"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="16">Default</button><button class="secondary" data-value="64">High</button></div>
+<div class="measure">Partial harmonic sum<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Each term is 1/n. The sums grow without bound, even though individual terms approach zero. The comparison curve shows ln n.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../tangent-glide/" >Tangent Glide</a><a href="../area-balance/" >Signed Area</a><a href="../logistic-inflection/" >Logistic Inflection</a><a href="../oscillator-phase/" >Oscillator Phase</a><a href="../harmonic-sum/" aria-current="page">Harmonic Sum</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

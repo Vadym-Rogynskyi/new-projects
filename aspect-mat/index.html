@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aspect Mat | New Projects</title><meta name="description" content="Fit a landscape image inside a square canvas.">
+<meta property="og:title" content="Aspect Mat | New Projects"><meta property="og:description" content="Fit a landscape image inside a square canvas.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="aspect-mat" data-topic="design" style="--accent:#e7acfc"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Visual composition</a>
+<section class="intro"><h1>Aspect Mat</h1><p>Fit a landscape image inside a square canvas.</p></section></div>
+<section class="lab-workbench" aria-label="Patterns and proportion">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Aspect Mat visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Image width / height<output id="variable-value">1.6</output><input id="variable" type="range" min="1" max="3" step="0.05" value="1.6"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="1.6">Default</button><button class="secondary" data-value="3">High</button></div>
+<div class="measure">Canvas area covered (%)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The image is scaled to fill the canvas width without cropping. Its normalized height is 1/aspect, so it covers 100/aspect percent.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../stripe-rhythm/" >Stripe Rhythm</a><a href="../nested-frames/" >Nested Frames</a><a href="../aspect-mat/" aria-current="page">Aspect Mat</a><a href="../diagonal-checks/" >Diagonal Checks</a><a href="../margin-study/" >Margin Study</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

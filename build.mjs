@@ -21,10 +21,11 @@ const gallery=Object.entries(allCollections).map(([id,[title,color,format]])=>se
    : labs.filter(row=>row[2]===id).map(([slug,name,,desc])=>card(slug,name,desc,'data-lab-preview',color)).join('\n')
  )).join('\n');
 const options=Object.entries(allCollections).map(([id,[title]])=>`<option value="${id}">${title}</option>`).join('');
-const description='Explore 50 interactive projects across science, design and business.';
-writeFileSync('index.html',structure('Project Gallery',description,'','class="catalogue"',`<section class="home-hero"><div><h1>New Projects</h1><p>${description} Change a variable, run an experiment, and see what happens.</p><a class="cta" href="#exhibits">Explore 50 projects</a></div>
+const count=exhibits.length+labs.length;
+const description=`Explore ${count} interactive projects across science, design and business.`;
+writeFileSync('index.html',structure('Project Gallery',description,'','class="catalogue"',`<section class="home-hero"><div><h1>New Projects</h1><p>${description} Change a variable, run an experiment, and see what happens.</p><a class="cta" href="#exhibits">Explore ${count} projects</a></div>
 <div class="hero-installation" aria-hidden="true"><canvas class="hero-primary" data-model="four-bar"></canvas><canvas class="hero-field" data-lab-preview="two-source-field"></canvas><canvas class="hero-hues" data-lab-preview="hue-steps"></canvas></div></section>
-<section id="exhibits"><div class="filters"><label>Find a project<input id="project-search" type="search" placeholder="Search projects"></label><label>Topic<select id="project-category"><option value="all">All topics</option>${options}</select></label><output id="search-count" role="status">50 of 50 projects</output></div>
+<section id="exhibits"><div class="filters"><label>Find a project<input id="project-search" type="search" placeholder="Search projects"></label><label>Topic<select id="project-category"><option value="all">All topics</option>${options}</select></label><output id="search-count" role="status">${count} of ${count} projects</output></div>
 <p id="no-projects" hidden>No projects match. Try a different search or topic.</p>${gallery}</section>`,['app.mjs','lab-view.mjs']));
 
 for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exhibits){

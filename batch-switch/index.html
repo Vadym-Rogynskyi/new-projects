@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Batch Switch | New Projects</title><meta name="description" content="See how batching changes setup overhead.">
+<meta property="og:title" content="Batch Switch | New Projects"><meta property="og:description" content="See how batching changes setup overhead.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="batch-switch" data-topic="work" style="--accent:#f1a8c5"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Work & scheduling</a>
+<section class="intro"><h1>Batch Switch</h1><p>See how batching changes setup overhead.</p></section></div>
+<section class="lab-workbench" aria-label="Time and task models">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Batch Switch visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Items per batch<output id="variable-value">8</output><input id="variable" type="range" min="1" max="30" step="1" value="8"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="8">Default</button><button class="secondary" data-value="30">High</button></div>
+<div class="measure">Total processing time (minutes)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Sixty items each take two minutes. Every batch needs a five-minute setup, so total time is 120 + 5 × ceil(60/b).</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../batch-switch/" aria-current="page">Batch Switch</a><a href="../calendar-buffer/" >Calendar Buffer</a><a href="../two-lane-work/" >Two-Lane Work</a><a href="../review-sampling/" >Review Sampling</a><a href="../handoff-delay/" >Handoff Delay</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

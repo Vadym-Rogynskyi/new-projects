@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contour Basin | New Projects</title><meta name="description" content="Move the waterline over a synthetic basin.">
+<meta property="og:title" content="Contour Basin | New Projects"><meta property="og:description" content="Move the waterline over a synthetic basin.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="contour-basin" data-topic="water" style="--accent:#87dcd0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Water & terrain</a>
+<section class="intro"><h1>Contour Basin</h1><p>Move the waterline over a synthetic basin.</p></section></div>
+<section class="lab-workbench" aria-label="Terrain and flow">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Contour Basin visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Waterline height<output id="variable-value">0.75</output><input id="variable" type="range" min="0.1" max="1.8" step="0.05" value="0.75"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.1">Low</button><button class="secondary" data-value="0.75">Default</button><button class="secondary" data-value="1.8">High</button></div>
+<div class="measure">Inundated area (square units)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The terrain is z = (x² + y²)/2. Flooding below the waterline fills a circular footprint of radius √(2h), inside the displayed square.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../reservoir-balance/" >Reservoir Balance</a><a href="../rainfall-roof/" >Rainfall on a Roof</a><a href="../contour-basin/" aria-current="page">Contour Basin</a><a href="../river-crossing/" >River Crossing</a><a href="../slope-run/" >Slope and Run</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

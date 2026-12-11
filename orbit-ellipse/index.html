@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit Ellipse | New Projects</title><meta name="description" content="Move the focus away from the center of an elliptical orbit.">
+<meta property="og:title" content="Orbit Ellipse | New Projects"><meta property="og:description" content="Move the focus away from the center of an elliptical orbit.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="orbit-ellipse" data-topic="sky" style="--accent:#b7b6ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Orbital models</a>
+<section class="intro"><h1>Orbit Ellipse</h1><p>Move the focus away from the center of an elliptical orbit.</p></section></div>
+<section class="lab-workbench" aria-label="Orbit traces">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Orbit Ellipse visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Eccentricity<output id="variable-value">0.55</output><input id="variable" type="range" min="0" max="0.85" step="0.01" value="0.55"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0">Low</button><button class="secondary" data-value="0.55">Default</button><button class="secondary" data-value="0.85">High</button></div>
+<div class="measure">Apoapsis to periapsis ratio<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The semi-major axis is one. Distances from the focus at the far and near points are 1 + e and 1 − e.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../orbit-ellipse/" aria-current="page">Orbit Ellipse</a><a href="../orbit-period/" >Orbit Period</a><a href="../orbital-speed/" >Orbital Speed</a><a href="../light-delay/" >Space Signal Delay</a><a href="../inverse-square/" >Inverse-Square Beacon</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

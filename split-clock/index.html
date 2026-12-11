@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Split Clock | New Projects</title><meta name="description" content="Turn an even running pace into cumulative 5K splits.">
+<meta property="og:title" content="Split Clock | New Projects"><meta property="og:description" content="Turn an even running pace into cumulative 5K splits.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="split-clock" data-topic="sport" style="--accent:#f4d481"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Sports analytics</a>
+<section class="intro"><h1>Split Clock</h1><p>Turn an even running pace into cumulative 5K splits.</p></section></div>
+<section class="lab-workbench" aria-label="Trajectories and probabilities">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Split Clock visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Pace (minutes per km)<output id="variable-value">5.3</output><input id="variable" type="range" min="3" max="9" step="0.1" value="5.3"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="3">Low</button><button class="secondary" data-value="5.3">Default</button><button class="secondary" data-value="9">High</button></div>
+<div class="measure">5K finish time (minutes)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The runner holds the same pace for the whole 5 km. Each plotted point is the elapsed time at a kilometer marker.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../tennis-hold/" >Tennis Hold Probability</a><a href="../ballistic-arc/" >Ballistic Arc</a><a href="../split-clock/" aria-current="page">Split Clock</a><a href="../match-sample/" >Match Sample</a><a href="../interval-session/" >Interval Session</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

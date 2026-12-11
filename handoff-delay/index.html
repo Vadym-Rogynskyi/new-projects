@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handoff Delay | New Projects</title><meta name="description" content="Compare task time with time lost between owners.">
+<meta property="og:title" content="Handoff Delay | New Projects"><meta property="og:description" content="Compare task time with time lost between owners.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="handoff-delay" data-topic="work" style="--accent:#f1a8c5"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Work & scheduling</a>
+<section class="intro"><h1>Handoff Delay</h1><p>Compare task time with time lost between owners.</p></section></div>
+<section class="lab-workbench" aria-label="Time and task models">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Handoff Delay visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Delay per handoff (hours)<output id="variable-value">3</output><input id="variable" type="range" min="0" max="12" step="0.25" value="3"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0">Low</button><button class="secondary" data-value="3">Default</button><button class="secondary" data-value="12">High</button></div>
+<div class="measure">Total lead time (hours)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Four sequential tasks take 3, 2, 5 and 4 hours. Each of the three handoffs adds the same delay. The example uses elapsed hours without a work calendar.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../batch-switch/" >Batch Switch</a><a href="../calendar-buffer/" >Calendar Buffer</a><a href="../two-lane-work/" >Two-Lane Work</a><a href="../review-sampling/" >Review Sampling</a><a href="../handoff-delay/" aria-current="page">Handoff Delay</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

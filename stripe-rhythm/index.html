@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stripe Rhythm | New Projects</title><meta name="description" content="Change how much of each stripe repeat is filled.">
+<meta property="og:title" content="Stripe Rhythm | New Projects"><meta property="og:description" content="Change how much of each stripe repeat is filled.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="stripe-rhythm" data-topic="design" style="--accent:#e7acfc"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Visual composition</a>
+<section class="intro"><h1>Stripe Rhythm</h1><p>Change how much of each stripe repeat is filled.</p></section></div>
+<section class="lab-workbench" aria-label="Patterns and proportion">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Stripe Rhythm visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Filled width (%)<output id="variable-value">35</output><input id="variable" type="range" min="10" max="90" step="1" value="35"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="10">Low</button><button class="secondary" data-value="35">Default</button><button class="secondary" data-value="90">High</button></div>
+<div class="measure">Filled fraction<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The repeated vertical bands are filled for the selected fraction of each period. Edge pixels can make the rendered proportion differ slightly.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../stripe-rhythm/" aria-current="page">Stripe Rhythm</a><a href="../nested-frames/" >Nested Frames</a><a href="../aspect-mat/" >Aspect Mat</a><a href="../diagonal-checks/" >Diagonal Checks</a><a href="../margin-study/" >Margin Study</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

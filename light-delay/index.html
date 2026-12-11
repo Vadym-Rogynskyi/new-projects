@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Space Signal Delay | New Projects</title><meta name="description" content="Estimate the one-way travel time of a radio signal.">
+<meta property="og:title" content="Space Signal Delay | New Projects"><meta property="og:description" content="Estimate the one-way travel time of a radio signal.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="light-delay" data-topic="sky" style="--accent:#b7b6ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Orbital models</a>
+<section class="intro"><h1>Space Signal Delay</h1><p>Estimate the one-way travel time of a radio signal.</p></section></div>
+<section class="lab-workbench" aria-label="Orbit traces">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Space Signal Delay visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Distance (million km)<output id="variable-value">120</output><input id="variable" type="range" min="10" max="300" step="1" value="120"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="10">Low</button><button class="secondary" data-value="120">Default</button><button class="secondary" data-value="300">High</button></div>
+<div class="measure">One-way delay (minutes)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The vacuum speed of light is exactly 299,792.458 km/s. This model assumes a fixed separation and ignores processing delays.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../orbit-ellipse/" >Orbit Ellipse</a><a href="../orbit-period/" >Orbit Period</a><a href="../orbital-speed/" >Orbital Speed</a><a href="../light-delay/" aria-current="page">Space Signal Delay</a><a href="../inverse-square/" >Inverse-Square Beacon</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

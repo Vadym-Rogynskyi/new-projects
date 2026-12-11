@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review Sampling | New Projects</title><meta name="description" content="Estimate the chance of detecting at least one issue.">
+<meta property="og:title" content="Review Sampling | New Projects"><meta property="og:description" content="Estimate the chance of detecting at least one issue.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="review-sampling" data-topic="work" style="--accent:#f1a8c5"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Work & scheduling</a>
+<section class="intro"><h1>Review Sampling</h1><p>Estimate the chance of detecting at least one issue.</p></section></div>
+<section class="lab-workbench" aria-label="Time and task models">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Review Sampling visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Items reviewed<output id="variable-value">15</output><input id="variable" type="range" min="1" max="50" step="1" value="15"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="15">Default</button><button class="secondary" data-value="50">High</button></div>
+<div class="measure">Detection probability<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Each reviewed item independently has a 5% issue probability. Reviewing n items detects at least one issue with probability 1 − 0.95^n.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../batch-switch/" >Batch Switch</a><a href="../calendar-buffer/" >Calendar Buffer</a><a href="../two-lane-work/" >Two-Lane Work</a><a href="../review-sampling/" aria-current="page">Review Sampling</a><a href="../handoff-delay/" >Handoff Delay</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

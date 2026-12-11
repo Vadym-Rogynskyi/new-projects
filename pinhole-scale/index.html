@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinhole Scale | New Projects</title><meta name="description" content="Move an object closer to an ideal pinhole camera.">
+<meta property="og:title" content="Pinhole Scale | New Projects"><meta property="og:description" content="Move an object closer to an ideal pinhole camera.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="pinhole-scale" data-topic="optics" style="--accent:#9fdbff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Light & optics</a>
+<section class="intro"><h1>Pinhole Scale</h1><p>Move an object closer to an ideal pinhole camera.</p></section></div>
+<section class="lab-workbench" aria-label="Rays and intensity">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Pinhole Scale visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Object distance (m)<output id="variable-value">1.4</output><input id="variable" type="range" min="0.4" max="4" step="0.05" value="1.4"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.4">Low</button><button class="secondary" data-value="1.4">Default</button><button class="secondary" data-value="4">High</button></div>
+<div class="measure">Projected image height (cm)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Similar triangles give image height = object height × screen distance / object distance. The object is 1.2 m tall and the screen is 0.08 m behind the pinhole.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../polarizer-angle/" >Polarizer Angle</a><a href="../mirror-ray/" >Mirror Ray</a><a href="../critical-angle/" >Critical Angle</a><a href="../pinhole-scale/" aria-current="page">Pinhole Scale</a><a href="../light-absorption/" >Light Absorption</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

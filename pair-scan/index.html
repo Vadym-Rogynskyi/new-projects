@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pair Scan | New Projects</title><meta name="description" content="Count how quickly all pairwise comparisons grow.">
+<meta property="og:title" content="Pair Scan | New Projects"><meta property="og:description" content="Count how quickly all pairwise comparisons grow.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="pair-scan" data-topic="computing" style="--accent:#afc1ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Computing & information</a>
+<section class="intro"><h1>Pair Scan</h1><p>Count how quickly all pairwise comparisons grow.</p></section></div>
+<section class="lab-workbench" aria-label="Operation counts">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Pair Scan visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Item count<output id="variable-value">25</output><input id="variable" type="range" min="2" max="80" step="1" value="25"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="2">Low</button><button class="secondary" data-value="25">Default</button><button class="secondary" data-value="80">High</button></div>
+<div class="measure">Unordered pairs<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Each item can pair with n − 1 others. Dividing by two accounts for reversed duplicates.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../binary-search/" >Binary Search Steps</a><a href="../bit-quantization/" >Bit Quantization</a><a href="../run-length/" >Run-Length Compression</a><a href="../prefix-budget/" >Prefix Budget</a><a href="../pair-scan/" aria-current="page">Pair Scan</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

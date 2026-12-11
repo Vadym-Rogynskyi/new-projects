@@ -79,7 +79,7 @@ function draw(canvas,model,category,thumb=false){
       label(Math.round(hue)+'° / '+Math.round(s)+'% / '+Math.round(l)+'%',x+width/2,area.y+area.h+2);
     });
   }else if(model.bars){
-    const max=Math.max(...model.bars)*1.09, slot=area.w/model.bars.length;
+    const max= Math.max(...model.bars)*1.09 || 1, slot=area.w/model.bars.length;
     model.bars.forEach((value,i)=>{
       const bh=area.h*value/max, x=area.x+i*slot+slot*.13, y=area.y+area.h-bh;
       const g=ctx.createLinearGradient(x,y,x,area.y+area.h);
@@ -97,7 +97,7 @@ function draw(canvas,model,category,thumb=false){
     let xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(0,...ys),ymax=Math.max(0,...ys);
     if(xmax===xmin)xmax=xmin+1;
     if(ymax===ymin)ymax=ymin+1;
-    if(category==='geometry'){
+    if(['geometry','sky','design'].includes(category) && model.series.length !== 0 && (model.series[0][0][0]<0 || category==='geometry')){
       const unit=Math.min(area.w/(xmax-xmin),area.h/(ymax-ymin));
       const xExtra=(area.w/unit-xmax+xmin)/2,yExtra=(area.h/unit-ymax+ymin)/2;
       xmin-=xExtra;xmax+=xExtra;ymin-=yExtra;ymax+=yExtra;
@@ -186,15 +186,25 @@ if(lab){
   update(value);
 }else{
   const previews=document.querySelectorAll('canvas[data-lab-preview]');
-  const observer=new ResizeObserver(entries=>entries.forEach(({target})=>{
+  const visited=new WeakSet();
+  const sizeObserver=new ResizeObserver(entries=>entries.forEach(({target})=>{
     const lab=labById.get(target.dataset.labPreview);
     draw(target,lab[11](lab[8]),lab[2],true);
   }));
-  previews.forEach(canvas=>observer.observe(canvas));
+  const viewportObserver=new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries){
+      if(!isIntersecting||visited.has(target))continue;
+      visited.add(target);
+      sizeObserver.observe(target);
+      viewportObserver.unobserve(target);
+    }
+  },{rootMargin:'350px'});
+  previews.forEach(canvas=>viewportObserver.observe(canvas));
   const filter=get('project-search');
   if(filter){
     const groups=[...document.querySelectorAll('[data-collection]')];
     const category=get('project-category');
+    const total=groups.reduce((count,group)=>count+group.querySelectorAll('.card').length,0);
     function apply(){
       const words=filter.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
       let count=0;
@@ -208,7 +218,7 @@ if(lab){
         group.hidden=shown===0;
         count+=shown;
       }
-      get('search-count').textContent=count+' of 50 projects';
+      get('search-count').textContent=count+' of '+total+' projects';
       get('no-projects').hidden=count>0;
     }
     filter.oninput=apply;category.onchange=apply;apply();

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit Period | New Projects</title><meta name="description" content="Compare orbital periods at different radii.">
+<meta property="og:title" content="Orbit Period | New Projects"><meta property="og:description" content="Compare orbital periods at different radii.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="orbit-period" data-topic="sky" style="--accent:#b7b6ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Orbital models</a>
+<section class="intro"><h1>Orbit Period</h1><p>Compare orbital periods at different radii.</p></section></div>
+<section class="lab-workbench" aria-label="Orbit traces">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Orbit Period visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Radius relative to reference<output id="variable-value">1.7</output><input id="variable" type="range" min="0.3" max="3" step="0.05" value="1.7"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.3">Low</button><button class="secondary" data-value="1.7">Default</button><button class="secondary" data-value="3">High</button></div>
+<div class="measure">Period relative to reference<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Circular orbits around the same point mass have periods proportional to radius raised to the power 3/2.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../orbit-ellipse/" >Orbit Ellipse</a><a href="../orbit-period/" aria-current="page">Orbit Period</a><a href="../orbital-speed/" >Orbital Speed</a><a href="../light-delay/" >Space Signal Delay</a><a href="../inverse-square/" >Inverse-Square Beacon</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

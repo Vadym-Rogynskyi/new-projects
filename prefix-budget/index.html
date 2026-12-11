@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prefix Budget | New Projects</title><meta name="description" content="Compare a fixed-width code with a simple prefix code.">
+<meta property="og:title" content="Prefix Budget | New Projects"><meta property="og:description" content="Compare a fixed-width code with a simple prefix code.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="prefix-budget" data-topic="computing" style="--accent:#afc1ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Computing & information</a>
+<section class="intro"><h1>Prefix Budget</h1><p>Compare a fixed-width code with a simple prefix code.</p></section></div>
+<section class="lab-workbench" aria-label="Operation counts">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Prefix Budget visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Most common symbol probability<output id="variable-value">0.62</output><input id="variable" type="range" min="0.25" max="0.95" step="0.01" value="0.62"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.25">Low</button><button class="secondary" data-value="0.62">Default</button><button class="secondary" data-value="0.95">High</button></div>
+<div class="measure">Average prefix bits per symbol<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The four codes are 0, 10, 110 and 111. The three rarer symbols split the remaining probability equally. Fixed width uses two bits per symbol.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../binary-search/" >Binary Search Steps</a><a href="../bit-quantization/" >Bit Quantization</a><a href="../run-length/" >Run-Length Compression</a><a href="../prefix-budget/" aria-current="page">Prefix Budget</a><a href="../pair-scan/" >Pair Scan</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Street Modes | New Projects</title><meta name="description" content="Compare how many riders three vehicle streams carry.">
+<meta property="og:title" content="Street Modes | New Projects"><meta property="og:description" content="Compare how many riders three vehicle streams carry.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="street-modes" data-topic="cities" style="--accent:#edbb89"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Cities & mobility</a>
+<section class="intro"><h1>Street Modes</h1><p>Compare how many riders three vehicle streams carry.</p></section></div>
+<section class="lab-workbench" aria-label="Routes and comparisons">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Street Modes visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Bus riders per vehicle<output id="variable-value">42</output><input id="variable" type="range" min="5" max="85" step="1" value="42"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="5">Low</button><button class="secondary" data-value="42">Default</button><button class="secondary" data-value="85">High</button></div>
+<div class="measure">Bus riders per hour<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The example uses 30 buses, 600 cars with 1.4 people each, and 300 single-rider bicycles per hour. It compares stipulated flows rather than estimating road capacity.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../grid-detour/" >Grid Detour</a><a href="../platform-wait/" >Platform Wait</a><a href="../signal-cycle/" >Signal Cycle</a><a href="../street-modes/" aria-current="page">Street Modes</a><a href="../walking-radius/" >Walking Radius</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

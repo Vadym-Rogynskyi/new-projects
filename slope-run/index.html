@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slope and Run | New Projects</title><meta name="description" content="Adjust a hillside grade and inspect its elevation profile.">
+<meta property="og:title" content="Slope and Run | New Projects"><meta property="og:description" content="Adjust a hillside grade and inspect its elevation profile.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="slope-run" data-topic="water" style="--accent:#87dcd0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Water & terrain</a>
+<section class="intro"><h1>Slope and Run</h1><p>Adjust a hillside grade and inspect its elevation profile.</p></section></div>
+<section class="lab-workbench" aria-label="Terrain and flow">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Slope and Run visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Grade (%)<output id="variable-value">12</output><input id="variable" type="range" min="1" max="35" step="1" value="12"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="12">Default</button><button class="secondary" data-value="35">High</button></div>
+<div class="measure">Rise over 100 m (m)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Grade is rise divided by horizontal run, expressed as a percent. The profile uses a constant grade over 100 horizontal meters.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../reservoir-balance/" >Reservoir Balance</a><a href="../rainfall-roof/" >Rainfall on a Roof</a><a href="../contour-basin/" >Contour Basin</a><a href="../river-crossing/" >River Crossing</a><a href="../slope-run/" aria-current="page">Slope and Run</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

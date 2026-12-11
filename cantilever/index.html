@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cantilever Profile | New Projects</title><meta name="description" content="Follow the deflection of an ideal beam with a tip load.">
+<meta property="og:title" content="Cantilever Profile | New Projects"><meta property="og:description" content="Follow the deflection of an ideal beam with a tip load.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="cantilever" data-topic="materials" style="--accent:#e8aab0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Materials & structures</a>
+<section class="intro"><h1>Cantilever Profile</h1><p>Follow the deflection of an ideal beam with a tip load.</p></section></div>
+<section class="lab-workbench" aria-label="Structural profiles">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Cantilever Profile visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Tip load (N)<output id="variable-value">25</output><input id="variable" type="range" min="5" max="60" step="1" value="25"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="5">Low</button><button class="secondary" data-value="25">Default</button><button class="secondary" data-value="60">High</button></div>
+<div class="measure">Tip deflection (mm)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The beam is one meter long and has flexural rigidity EI = 2,000 N·m². Small-deflection beam theory gives y(x) = Fx²(3L − x)/(6EI).</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../cantilever/" aria-current="page">Cantilever Profile</a><a href="../beam-depth/" >Beam Depth</a><a href="../spring-pair/" >Spring Pair</a><a href="../expansion-strip/" >Expansion Strip</a><a href="../elastic-energy/" >Elastic Energy</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Binary Search Steps | New Projects</title><meta name="description" content="Compare halving a sorted search space with scanning it.">
+<meta property="og:title" content="Binary Search Steps | New Projects"><meta property="og:description" content="Compare halving a sorted search space with scanning it.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="binary-search" data-topic="computing" style="--accent:#afc1ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Computing & information</a>
+<section class="intro"><h1>Binary Search Steps</h1><p>Compare halving a sorted search space with scanning it.</p></section></div>
+<section class="lab-workbench" aria-label="Operation counts">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Binary Search Steps visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">List size<output id="variable-value">128</output><input id="variable" type="range" min="4" max="1024" step="1" value="128"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="4">Low</button><button class="secondary" data-value="128">Default</button><button class="secondary" data-value="1024">High</button></div>
+<div class="measure">Worst-case binary probes<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Binary search discards half of the remaining sorted interval after each unsuccessful probe. Its worst-case probe count is floor(log₂ n) + 1.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../binary-search/" aria-current="page">Binary Search Steps</a><a href="../bit-quantization/" >Bit Quantization</a><a href="../run-length/" >Run-Length Compression</a><a href="../prefix-budget/" >Prefix Budget</a><a href="../pair-scan/" >Pair Scan</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>
