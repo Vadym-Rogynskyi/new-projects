@@ -1,4 +1,4 @@
-import {collections,labs} from './labs.mjs';
+import {collections,labs} from './labs.mjs?v=100';
 
 const labById=new Map(labs.map(lab=>[lab[0],lab]));
 const colors=['#97eef2','#e9a1b9','#e4d99a'];

@@ -26,7 +26,7 @@ const description=`Explore ${count} interactive projects across science, design 
 writeFileSync('index.html',structure('Project Gallery',description,'','class="catalogue"',`<section class="home-hero"><div><h1>New Projects</h1><p>${description} Change a variable, run an experiment, and see what happens.</p><a class="cta" href="#exhibits">Explore ${count} projects</a></div>
 <div class="hero-installation" aria-hidden="true"><canvas class="hero-primary" data-model="four-bar"></canvas><canvas class="hero-field" data-lab-preview="two-source-field"></canvas><canvas class="hero-hues" data-lab-preview="hue-steps"></canvas></div></section>
 <section id="exhibits"><div class="filters"><label>Find a project<input id="project-search" type="search" placeholder="Search projects"></label><label>Topic<select id="project-category"><option value="all">All topics</option>${options}</select></label><output id="search-count" role="status">${count} of ${count} projects</output></div>
-<p id="no-projects" hidden>No projects match. Try a different search or topic.</p>${gallery}</section>`,['app.mjs','lab-view.mjs']));
+<p id="no-projects" hidden>No projects match. Try a different search or topic.</p>${gallery}</section>`,['app.mjs','lab-view.mjs?v=100']));
 
 for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exhibits){
   const navigation=exhibits.map(([slug,name])=>`<a href="../${slug}/" ${slug===id?'aria-current="page"':''}>${name}</a>`).join('');
@@ -69,5 +69,5 @@ for(const [id,title,category,description,setting,min,max,step,initial,metric,not
 <section class="notes"><div><h2>How it works</h2><p>${notes}</p></div><div><p>${category==='business'?'Illustrative scenario with invented inputs.':'Interactive model using the assumptions shown here.'}</p>${source?`<p><a href="${source[1]}">${source[0]}</a></p>`:''}</div></section>
 <nav aria-label="Explore related projects">${navigation}</nav>`;
   mkdirSync(id,{recursive:true});
-  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,['lab-view.mjs']));
+  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,['lab-view.mjs?v=100']));
 }
