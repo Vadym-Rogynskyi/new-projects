@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rack and Pinion | New Projects</title><meta name="description" content="Turn angular motion into linear travel.">
 <meta property="og:title" content="Rack and Pinion | New Projects"><meta property="og:description" content="Turn angular motion into linear travel.">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body data-exhibit="rack" style="--accent:#edda86"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><section class="intro"><h1>Rack and Pinion</h1><p>Turn angular motion into linear travel.</p></section>
 <section class="station" aria-label="Interactive mechanism">
@@ -17,11 +17,14 @@
 <div class="limits">Cycle range <output id="bounds"></output></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>At the pitch line the ideal rack travels a distance rθ without slip. The model uses a reversible sweep so the rack remains in view. Teeth are schematic.</p></div><div><p>Idealized geometry. The symbol u denotes a model length unit.</p><p><a href="https://www.cs.cmu.edu/~rapidproto/mechanisms/">Carnegie Mellon University reference</a></p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Other mechanisms"><a href="../slider-crank/" >Slider Crank</a><a href="../scotch-yoke/" >Scotch Yoke</a><a href="../four-bar/" >Four-Bar Linkage</a><a href="../geneva/" >Geneva Drive</a><a href="../trammel/" >Elliptic Trammel</a><a href="../quick-return/" >Quick Return</a><a href="../rack/" aria-current="page">Rack and Pinion</a><a href="../cam/" >Cam and Follower</a><a href="../tusi/" >Tusi Couple</a><a href="../belt/" >Belt and Pulleys</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../app.mjs"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>
+<script type="module" src="../app.mjs"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

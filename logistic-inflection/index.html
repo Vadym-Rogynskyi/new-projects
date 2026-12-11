@@ -2,13 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Logistic Inflection | New Projects</title><meta name="description" content="Make a logistic curve steeper without moving its inflection.">
 <meta property="og:title" content="Logistic Inflection | New Projects"><meta property="og:description" content="Make a logistic curve steeper without moving its inflection.">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body class="lab-page" data-lab="logistic-inflection" data-topic="calculus" style="--accent:#b4e1a1"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Calculus in motion</a>
 <section class="intro"><h1>Logistic Inflection</h1><p>Make a logistic curve steeper without moving its inflection.</p></section></div>
 <section class="lab-workbench" aria-label="Functions and phase plots">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="Logistic Inflection visualization"></canvas></div>
 <div class="panel lab-panel">
+
 <label class="control" for="variable">Growth coefficient<output id="variable-value">1.2</output><input id="variable" type="range" min="0.2" max="3" step="0.05" value="1.2"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.2">Low</button><button class="secondary" data-value="1.2">Default</button><button class="secondary" data-value="3">High</button></div>
 <div class="measure">Slope at the inflection<output id="lab-result" aria-live="off"></output></div>
@@ -16,11 +17,14 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The curve is 1/(1 + exp(−kx)). It is halfway to its upper limit at x = 0, where the slope is k/4.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../tangent-glide/" >Tangent Glide</a><a href="../area-balance/" >Signed Area</a><a href="../logistic-inflection/" aria-current="page">Logistic Inflection</a><a href="../oscillator-phase/" >Oscillator Phase</a><a href="../harmonic-sum/" >Harmonic Sum</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

@@ -2,13 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Event Wristbands | New Projects</title><meta name="description" content="Inventory coverage. Starting inventory is 600 units.">
 <meta property="og:title" content="Event Wristbands | New Projects"><meta property="og:description" content="Inventory coverage. Starting inventory is 600 units.">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body class="lab-page" data-lab="stock-coverage-event-wristbands" data-topic="supply" style="--accent:#ffa991"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Inventory & delivery</a>
 <section class="intro"><h1>Event Wristbands</h1><p>Inventory coverage. Starting inventory is 600 units.</p></section></div>
 <section class="lab-workbench" aria-label="Flow diagrams and charts">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="Event Wristbands visualization"></canvas></div>
 <div class="panel lab-panel">
+
 <label class="control" for="variable">Daily demand (units)<output id="variable-value">24</output><input id="variable" type="range" min="3" max="80" step="1" value="24"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="3">Low</button><button class="secondary" data-value="24">Default</button><button class="secondary" data-value="80">High</button></div>
 <div class="measure">Days of stock<output id="lab-result" aria-live="off"></output></div>
@@ -16,11 +17,14 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>Days of stock assumes fixed demand and no replenishment. The graph stops at zero inventory. Starting inventory is 600 units. All inputs are illustrative.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../stock-coverage-tea-cart/" >Tea Cart</a><a href="../stock-coverage-tape-drawer/" >Tape Drawer</a><a href="../stock-coverage-parts-bin/" >Parts Bin</a><a href="../stock-coverage-tennis-ball-locker/" >Tennis Ball Locker</a><a href="../stock-coverage-cafe-cups/" >Cafe Cups</a><a href="../stock-coverage-print-shop-paper/" >Print Shop Paper</a><a href="../stock-coverage-workshop-gloves/" >Workshop Gloves</a><a href="../stock-coverage-event-wristbands/" aria-current="page">Event Wristbands</a><a href="../stock-coverage-warehouse-labels/" >Warehouse Labels</a><a href="../stock-coverage-campus-welcome-packs/" >Campus Welcome Packs</a><a href="../order-lot-badge-dispatch/" >Badge Dispatch</a><a href="../order-lot-poster-dispatch/" >Poster Dispatch</a><a href="../order-lot-mug-dispatch/" >Mug Dispatch</a><a href="../order-lot-book-dispatch/" >Book Dispatch</a><a href="../order-lot-shirt-dispatch/" >Shirt Dispatch</a><a href="../order-lot-battery-case-dispatch/" >Battery Case Dispatch</a><a href="../order-lot-sleeve-dispatch/" >Sleeve Dispatch</a><a href="../order-lot-spare-parts-dispatch/" >Spare Parts Dispatch</a><a href="../order-lot-pin-dispatch/" >Pin Dispatch</a><a href="../order-lot-sticker-dispatch/" >Sticker Dispatch</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

@@ -2,13 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Camera Plate | New Projects</title><meta name="description" content="Mask width (mm) · 30">
 <meta property="og:title" content="Camera Plate | New Projects"><meta property="og:description" content="Mask width (mm) · 30">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body class="lab-page" data-lab="aperture-area-camera-plate" data-topic="opticsbench" style="--accent:#9fe7ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Optical benches</a>
 <section class="intro"><h1>Camera Plate</h1><p>Mask width (mm) · 30</p></section></div>
 <section class="lab-workbench" aria-label="Ray diagrams">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="Camera Plate visualization"></canvas></div>
 <div class="panel lab-panel">
+
 <label class="control" for="variable">Opening diameter (mm)<output id="variable-value">6</output><input id="variable" type="range" min="1" max="14" step="0.25" value="6"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="6">Default</button><button class="secondary" data-value="14">High</button></div>
 <div class="measure">Open area (mm²)<output id="lab-result" aria-live="off"></output></div>
@@ -16,11 +17,14 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The pattern shows a circular opening inside a square mask. Area is π times radius squared. The border marks the available mask width. Mask width (mm) is 30. Illustrative inputs.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../focus-bench-leaf-slide/" >Leaf Slide</a><a href="../focus-bench-stamp-projection/" >Stamp Projection</a><a href="../focus-bench-blueprint-lens/" >Blueprint Lens</a><a href="../focus-bench-museum-label/" >Museum Label</a><a href="../focus-bench-fabric-sample/" >Fabric Sample</a><a href="../focus-bench-portrait-slide/" >Portrait Slide</a><a href="../focus-bench-desk-projection/" >Desk Projection</a><a href="../focus-bench-classroom-screen/" >Classroom Screen</a><a href="../focus-bench-stage-projection/" >Stage Projection</a><a href="../focus-bench-long-hall-projection/" >Long Hall Projection</a><a href="../aperture-area-pocket-pinhole/" >Pocket Pinhole</a><a href="../aperture-area-slide-gate/" >Slide Gate</a><a href="../aperture-area-micro-projector/" >Micro Projector</a><a href="../aperture-area-macro-insert/" >Macro Insert</a><a href="../aperture-area-inspection-port/" >Inspection Port</a><a href="../aperture-area-loupe-stop/" >Loupe Stop</a><a href="../aperture-area-lab-iris/" >Lab Iris</a><a href="../aperture-area-camera-plate/" aria-current="page">Camera Plate</a><a href="../aperture-area-theater-stop/" >Theater Stop</a><a href="../aperture-area-wide-beam-mask/" >Wide Beam Mask</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=400"></script><script type="module" src="../project-tools.mjs?v=400"></script></body></html>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

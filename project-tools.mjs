@@ -1,4 +1,4 @@
-import {labs} from './labs.mjs?v=400';
+import {labs} from './labs.mjs?v=500';
 import {exhibits,solve,turn} from './models.mjs';
 
 const storageKey='new-projects-favorites';

@@ -1,4 +1,5 @@
-import {collections,labs} from './labs.mjs?v=400';
+import {renderSpatial,attachSpatialControls} from './spatial-view.mjs';
+import {collections,labs} from './labs.mjs?v=500';
 
 const labById=new Map(labs.map(lab=>[lab[0],lab]));
 const colors=['#97eef2','#e9a1b9','#e4d99a'];
@@ -33,7 +34,9 @@ export function draw(canvas,model,category,thumb=false){
   function dot(x,y,r,color){
     ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();
   }
-  if(model.field){
+  if(model.spatial){
+    renderSpatial(canvas,model.spatial,model.input,accent,thumb);
+  }else if(model.field){
     const width=Math.min(area.w,area.h), x0=(w-width)/2,y0=(h-width)/2;
     const n=thumb?24:60,tile=width/n;
     const shade=v=>model.signed
@@ -183,7 +186,8 @@ if(lab){
     }
   };
   new ResizeObserver(()=>update(value)).observe(canvas);
-  update(value);
+  if(get('spatial-time'))attachSpatialControls(canvas,()=>update(value));
+  else update(value);
 }else{
   const previews=document.querySelectorAll('canvas[data-lab-preview]');
   const visited=new WeakSet();

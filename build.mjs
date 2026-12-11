@@ -1,17 +1,25 @@
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {exhibits} from './models.mjs';
-import {galleryArtwork} from './gallery-collection.mjs';
+import {spatialById} from './spatial-models.mjs';
 import {collections,labs,references} from './labs.mjs';
 
 const structure=(title,desc,prefix,body,content,scripts=['app.mjs'])=>`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title} | New Projects</title><meta name="description" content="${desc}">
 <meta property="og:title" content="${title} | New Projects"><meta property="og:description" content="${desc}">
-<link rel="stylesheet" href="${prefix}style.css?v=${prefix?'300':'400'}"></head>
+<link rel="stylesheet" href="${prefix}style.css?v=500"></head>
 <body ${body}><header><a class="brand" href="${prefix}index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="${prefix}index.html#exhibits">All exhibits</a></header>
 <main>${content}</main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
 ${scripts.map(script=>`<script type="module" src="${prefix}${script}"></script>`).join('')}</body></html>`;
 
+const experimentDetails=`<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details>`;
+const spatialControls=`<div class="spatial-controls"><div class="tool-actions"><button id="spatial-play">Play timeline</button><button class="secondary" id="spatial-reset">Reset scene</button></div>
+<label class="control" for="spatial-time">Timeline <output id="spatial-clock">18%</output><input id="spatial-time" type="range" min="0" max="100" value="18"></label>
+<label class="control" for="spatial-zoom">Zoom<input id="spatial-zoom" type="range" min=".65" max="1.8" step=".05" value="1"></label>
+<div class="tool-actions"><button class="secondary" id="spatial-turn-left">Rotate left</button><button class="secondary" id="spatial-turn-right">Rotate right</button><button class="secondary" id="spatial-top">Top view</button></div></div>`;
 const projectTools=`<section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
@@ -45,7 +53,7 @@ writeFileSync('index.html',structure('Project Gallery',description,'','class="ca
 <div class="preview-head"><div><h2 id="compare-title">Compare projects</h2><p>Adjust each input or sweep both across their own ranges.</p></div><button class="secondary" id="compare-close" autofocus>Close</button></div>
 <div class="compare-grid">${['a','b'].map(key=>`<section class="compare-side"><label for="compare-${key}">Project ${key.toUpperCase()}</label><select id="compare-${key}"></select><canvas id="compare-canvas-${key}" aria-hidden="true"></canvas>
 <label class="control" for="compare-value-${key}"><span id="compare-input-${key}"></span><input id="compare-value-${key}" type="range"></label><output id="compare-result-${key}"></output><a id="compare-open-${key}">Open project</a></section>`).join('')}</div>
-<button id="compare-run">Sweep both</button></dialog>`,['project-tools.mjs?v=400','app.mjs','lab-view.mjs?v=400','gallery-preview.mjs?v=400','compare-gallery.mjs?v=400']));
+<button id="compare-run">Sweep both</button></dialog>`,['project-tools.mjs?v=500','app.mjs','lab-view.mjs?v=500','gallery-preview.mjs?v=500','compare-gallery.mjs?v=500']));
 
 for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exhibits){
   const navigation=exhibits.map(([slug,name])=>`<a href="../${slug}/" ${slug===id?'aria-current="page"':''}>${name}</a>`).join('');
@@ -65,20 +73,22 @@ for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exh
 <div class="limits">Cycle range <output id="bounds"></output></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>${notes}</p></div><div><p>Idealized geometry. The symbol u denotes a model length unit.</p><p>${source}</p></div></section>
-${projectTools}<nav aria-label="Other mechanisms">${navigation}</nav>`;
+${experimentDetails}${projectTools}<nav aria-label="Other mechanisms">${navigation}</nav>`;
   mkdirSync(id,{recursive:true});
-  writeFileSync(id+'/index.html',structure(title,desc,'../',`data-exhibit="${id}" style="--accent:${color}"`,content,['app.mjs','project-tools.mjs?v=300']));
+  writeFileSync(id+'/index.html',structure(title,desc,'../',`data-exhibit="${id}" style="--accent:${color}"`,content,['app.mjs','project-tools.mjs?v=500','experiment-details.mjs?v=500']));
 }
 
 for(const [id,title,category,description,setting,min,max,step,initial,metric,notes] of labs){
   const [group,color,format]=collections[category];
   const navigation=labs.filter(lab=>lab[2]===category).map(([slug,name])=>`<a href="../${slug}/" ${slug===id?'aria-current="page"':''}>${name}</a>`).join('');
   const source=references[id];
+  const spatial=spatialById.has(id);
   const content=`<div class="lab-heading"><a href="../#exhibits">${group}</a>
 <section class="intro"><h1>${title}</h1><p>${description}</p></section></div>
 <section class="lab-workbench" aria-label="${format}">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="${title} visualization"></canvas></div>
 <div class="panel lab-panel">
+${spatial?spatialControls:''}
 <label class="control" for="variable">${setting}<output id="variable-value">${initial}</output><input id="variable" type="range" min="${min}" max="${max}" step="${step}" value="${initial}"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="${min}">Low</button><button class="secondary" data-value="${initial}">Default</button><button class="secondary" data-value="${max}">High</button></div>
 <div class="measure">${metric}<output id="lab-result" aria-live="off"></output></div>
@@ -86,7 +96,7 @@ for(const [id,title,category,description,setting,min,max,step,initial,metric,not
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>${notes}</p></div><div><p>${category==='business'?'Illustrative scenario with invented inputs.':'Interactive model using the assumptions shown here.'}</p>${source?`<p><a href="${source[1]}">${source[0]}</a></p>`:''}</div></section>
-${projectTools}<nav aria-label="Explore related projects">${navigation}</nav>`;
+${experimentDetails}${projectTools}<nav aria-label="Explore related projects">${navigation}</nav>`;
   mkdirSync(id,{recursive:true});
-  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,galleryArtwork.has(id)?['lab-view.mjs?v=400','project-tools.mjs?v=400']:['lab-view.mjs?v=300','project-tools.mjs?v=300']));
+  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page${spatial?' spatial-page':''}" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,['lab-view.mjs?v=500','project-tools.mjs?v=500','experiment-details.mjs?v=500']));
 }

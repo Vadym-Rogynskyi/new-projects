@@ -2,13 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Screened Panel Lot | New Projects</title><meta name="description" content="Acceptance sampling. The lot contains 6 defective items.">
 <meta property="og:title" content="Screened Panel Lot | New Projects"><meta property="og:description" content="Acceptance sampling. The lot contains 6 defective items.">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body class="lab-page" data-lab="inspection-coverage-screened-panel-lot" data-topic="testing" style="--accent:#c9dc86"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Quality & reliability</a>
 <section class="intro"><h1>Screened Panel Lot</h1><p>Acceptance sampling. The lot contains 6 defective items.</p></section></div>
 <section class="lab-workbench" aria-label="Reliability charts">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="Screened Panel Lot visualization"></canvas></div>
 <div class="panel lab-panel">
+
 <label class="control" for="variable">Detection per defect (%)<output id="variable-value">67</output><input id="variable" type="range" min="10" max="100" step="1" value="67"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="10">Low</button><button class="secondary" data-value="67">Default</button><button class="secondary" data-value="100">High</button></div>
 <div class="measure">Probability of finding a defect<output id="lab-result" aria-live="off"></output></div>
@@ -16,11 +17,14 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The lot has a fixed count of defects. Each defective item is independently detected with the selected probability. The model assumes every item is screened. The lot contains 6 defective items. All inputs are illustrative.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../parallel-resilience-dual-sensor/" >Dual Sensor</a><a href="../parallel-resilience-triple-fan-bank/" >Triple Fan Bank</a><a href="../parallel-resilience-four-pump-rack/" >Four-Pump Rack</a><a href="../parallel-resilience-five-relay-bank/" >Five Relay Bank</a><a href="../parallel-resilience-six-channel-rack/" >Six Channel Rack</a><a href="../parallel-resilience-seven-antenna-array/" >Seven-Antenna Array</a><a href="../parallel-resilience-eight-link-cluster/" >Eight Link Cluster</a><a href="../parallel-resilience-nine-probe-array/" >Nine Probe Array</a><a href="../parallel-resilience-ten-beacon-cluster/" >Ten Beacon Cluster</a><a href="../parallel-resilience-twelve-module-cluster/" >Twelve Module Cluster</a><a href="../inspection-coverage-single-scratch/" >Single Scratch</a><a href="../inspection-coverage-two-bad-labels/" >Two Bad Labels</a><a href="../inspection-coverage-fastener-trio/" >Fastener Trio</a><a href="../inspection-coverage-four-bent-pins/" >Four Bent Pins</a><a href="../inspection-coverage-ink-test-lot/" >Ink Test Lot</a><a href="../inspection-coverage-screened-panel-lot/" aria-current="page">Screened Panel Lot</a><a href="../inspection-coverage-cap-seal-lot/" >Cap Seal Lot</a><a href="../inspection-coverage-eight-fiber-faults/" >Eight Fiber Faults</a><a href="../inspection-coverage-ten-misprints/" >Ten Misprints</a><a href="../inspection-coverage-twelve-voids/" >Twelve Voids</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inclined Twin | New Projects</title><meta name="description" content="Plane separation (degrees) · 25">
+<meta property="og:title" content="Inclined Twin | New Projects"><meta property="og:description" content="Plane separation (degrees) · 25">
+<link rel="stylesheet" href="../style.css?v=500"></head>
+<body class="lab-page spatial-page" data-lab="orbit-resonance-inclined-twin" data-topic="orbitalvolume" style="--accent:#a9d7ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Orbital laboratories</a>
+<section class="intro"><h1>Inclined Twin</h1><p>Plane separation (degrees) · 25</p></section></div>
+<section class="lab-workbench" aria-label="Rotatable orbital geometry">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Inclined Twin visualization"></canvas></div>
+<div class="panel lab-panel">
+<div class="spatial-controls"><div class="tool-actions"><button id="spatial-play">Play timeline</button><button class="secondary" id="spatial-reset">Reset scene</button></div>
+<label class="control" for="spatial-time">Timeline <output id="spatial-clock">18%</output><input id="spatial-time" type="range" min="0" max="100" value="18"></label>
+<label class="control" for="spatial-zoom">Zoom<input id="spatial-zoom" type="range" min=".65" max="1.8" step=".05" value="1"></label>
+<div class="tool-actions"><button class="secondary" id="spatial-turn-left">Rotate left</button><button class="secondary" id="spatial-turn-right">Rotate right</button><button class="secondary" id="spatial-top">Top view</button></div></div>
+<label class="control" for="variable">Outer orbital radius<output id="variable-value">1.5</output><input id="variable" type="range" min="1.1" max="2.2" step="0.05" value="1.5"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1.1">Low</button><button class="secondary" data-value="1.5">Default</button><button class="secondary" data-value="2.2">High</button></div>
+<div class="measure">Outer / inner period<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Two circular test-particle orbits share the same central mass. The inner radius is one and period scales with radius to the power 3/2. A bridge line shows the relative positions at the selected time. Plane separation (degrees) is 25.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../inclined-orbit-equatorial-sweep/" >Equatorial Sweep</a><a href="../inclined-orbit-shallow-inclination/" >Shallow Inclination</a><a href="../inclined-orbit-tilted-survey/" >Tilted Survey</a><a href="../inclined-orbit-intermediate-inclination/" >Intermediate Inclination</a><a href="../inclined-orbit-diagonal-orbit/" >Diagonal Orbit</a><a href="../inclined-orbit-steep-survey/" >Steep Survey</a><a href="../inclined-orbit-high-inclination/" >High Inclination</a><a href="../inclined-orbit-near-polar-sweep/" >Near Polar Sweep</a><a href="../inclined-orbit-polar-sweep/" >Polar Sweep</a><a href="../inclined-orbit-retrograde-plane/" >Retrograde Plane</a><a href="../orbit-resonance-coplanar-pair/" >Coplanar Pair</a><a href="../orbit-resonance-low-plane-separation/" >Low Plane Separation</a><a href="../orbit-resonance-reference-pair/" >Reference Pair</a><a href="../orbit-resonance-twin-survey/" >Twin Survey</a><a href="../orbit-resonance-inclined-twin/" aria-current="page">Inclined Twin</a><a href="../orbit-resonance-crossing-pair/" >Crossing Pair</a><a href="../orbit-resonance-split-survey/" >Split Survey</a><a href="../orbit-resonance-steep-pair/" >Steep Pair</a><a href="../orbit-resonance-wide-plane-pair/" >Wide Plane Pair</a><a href="../orbit-resonance-nearly-orthogonal-pair/" >Nearly Orthogonal Pair</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

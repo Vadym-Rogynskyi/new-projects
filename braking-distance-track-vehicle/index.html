@@ -2,13 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Track Vehicle | New Projects</title><meta name="description" content="Stopping distance. The scenario assumes a constant deceleration of 4.3 m/s².">
 <meta property="og:title" content="Track Vehicle | New Projects"><meta property="og:description" content="Stopping distance. The scenario assumes a constant deceleration of 4.3 m/s².">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body class="lab-page" data-lab="braking-distance-track-vehicle" data-topic="motion" style="--accent:#abcfff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Motion & travel</a>
 <section class="intro"><h1>Track Vehicle</h1><p>Stopping distance. The scenario assumes a constant deceleration of 4.3 m/s².</p></section></div>
 <section class="lab-workbench" aria-label="Motion plots">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="Track Vehicle visualization"></canvas></div>
 <div class="panel lab-panel">
+
 <label class="control" for="variable">Speed (km/h)<output id="variable-value">35</output><input id="variable" type="range" min="5" max="100" step="1" value="35"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="5">Low</button><button class="secondary" data-value="35">Default</button><button class="secondary" data-value="100">High</button></div>
 <div class="measure">Total stopping distance (m)<output id="lab-result" aria-live="off"></output></div>
@@ -16,11 +17,14 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The first second is reaction travel. Afterward, constant deceleration produces a braking distance proportional to speed squared. This is an idealized lesson, not a driving-distance recommendation. The scenario assumes a constant deceleration of 4.3 m/s². All inputs are illustrative.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../braking-distance-slow-cart/" >Slow Cart</a><a href="../braking-distance-indoor-trolley/" >Indoor Trolley</a><a href="../braking-distance-campus-shuttle/" >Campus Shuttle</a><a href="../braking-distance-electric-runabout/" >Electric Runabout</a><a href="../braking-distance-cargo-bike-model/" >Cargo Bike Model</a><a href="../braking-distance-test-sled/" >Test Sled</a><a href="../braking-distance-track-vehicle/" aria-current="page">Track Vehicle</a><a href="../braking-distance-passenger-car-model/" >Passenger Car Model</a><a href="../braking-distance-high-grip-sled/" >High-Grip Sled</a><a href="../braking-distance-instrumented-cart/" >Instrumented Cart</a><a href="../belt-throughput-envelope-lane/" >Envelope Lane</a><a href="../belt-throughput-bottle-lane/" >Bottle Lane</a><a href="../belt-throughput-carton-lane/" >Carton Lane</a><a href="../belt-throughput-parts-tray-lane/" >Parts Tray Lane</a><a href="../belt-throughput-parcel-lane/" >Parcel Lane</a><a href="../belt-throughput-canister-lane/" >Canister Lane</a><a href="../belt-throughput-case-lane/" >Case Lane</a><a href="../belt-throughput-crate-lane/" >Crate Lane</a><a href="../belt-throughput-pallet-lane/" >Pallet Lane</a><a href="../belt-throughput-oversize-lane/" >Oversize Lane</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foam Ball Arc | New Projects</title><meta name="description" content="Launch speed (m/s) · 4">
+<meta property="og:title" content="Foam Ball Arc | New Projects"><meta property="og:description" content="Launch speed (m/s) · 4">
+<link rel="stylesheet" href="../style.css?v=500"></head>
+<body class="lab-page spatial-page" data-lab="ballistic-volume-foam-ball-arc" data-topic="flowvolume" style="--accent:#ffbb8c"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Flow trajectories</a>
+<section class="intro"><h1>Foam Ball Arc</h1><p>Launch speed (m/s) · 4</p></section></div>
+<section class="lab-workbench" aria-label="Time-dependent 3D paths">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Foam Ball Arc visualization"></canvas></div>
+<div class="panel lab-panel">
+<div class="spatial-controls"><div class="tool-actions"><button id="spatial-play">Play timeline</button><button class="secondary" id="spatial-reset">Reset scene</button></div>
+<label class="control" for="spatial-time">Timeline <output id="spatial-clock">18%</output><input id="spatial-time" type="range" min="0" max="100" value="18"></label>
+<label class="control" for="spatial-zoom">Zoom<input id="spatial-zoom" type="range" min=".65" max="1.8" step=".05" value="1"></label>
+<div class="tool-actions"><button class="secondary" id="spatial-turn-left">Rotate left</button><button class="secondary" id="spatial-turn-right">Rotate right</button><button class="secondary" id="spatial-top">Top view</button></div></div>
+<label class="control" for="variable">Launch angle (degrees)<output id="variable-value">42</output><input id="variable" type="range" min="15" max="75" step="1" value="42"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="15">Low</button><button class="secondary" data-value="42">Default</button><button class="secondary" data-value="75">High</button></div>
+<div class="measure">Level-ground range (m)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Six paths have the same speed and elevation angle with different azimuths. The scene uses constant gravity of 9.81 m/s², level ground and no air resistance. The visible trajectory is uniformly rescaled to fit. Launch speed (m/s) is 4.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../vortex-conveyor-fine-vortex/" >Fine Vortex</a><a href="../vortex-conveyor-thread-vortex/" >Thread Vortex</a><a href="../vortex-conveyor-spindle-flow/" >Spindle Flow</a><a href="../vortex-conveyor-twist-duct/" >Twist Duct</a><a href="../vortex-conveyor-vortex-column/" >Vortex Column</a><a href="../vortex-conveyor-broad-swirl/" >Broad Swirl</a><a href="../vortex-conveyor-jet-spiral/" >Jet Spiral</a><a href="../vortex-conveyor-annular-swirl/" >Annular Swirl</a><a href="../vortex-conveyor-outer-tracer-bank/" >Outer Tracer Bank</a><a href="../vortex-conveyor-wide-flow-ring/" >Wide Flow Ring</a><a href="../ballistic-volume-foam-ball-arc/" aria-current="page">Foam Ball Arc</a><a href="../ballistic-volume-practice-arc/" >Practice Arc</a><a href="../ballistic-volume-short-throw/" >Short Throw</a><a href="../ballistic-volume-lob-arc/" >Lob Arc</a><a href="../ballistic-volume-practice-lob/" >Practice Lob</a><a href="../ballistic-volume-training-toss/" >Training Toss</a><a href="../ballistic-volume-field-toss/" >Field Toss</a><a href="../ballistic-volume-high-lob/" >High Lob</a><a href="../ballistic-volume-court-lob/" >Court Lob</a><a href="../ballistic-volume-long-field-arc/" >Long Field Arc</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

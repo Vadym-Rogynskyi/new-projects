@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Full Toroid | New Projects</title><meta name="description" content="Tube radius · 0.5">
+<meta property="og:title" content="Full Toroid | New Projects"><meta property="og:description" content="Tube radius · 0.5">
+<link rel="stylesheet" href="../style.css?v=500"></head>
+<body class="lab-page spatial-page" data-lab="twisted-torus-full-toroid" data-topic="spaceforms" style="--accent:#bcb0ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Spatial geometry</a>
+<section class="intro"><h1>Full Toroid</h1><p>Tube radius · 0.5</p></section></div>
+<section class="lab-workbench" aria-label="Rotatable parametric geometry">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Full Toroid visualization"></canvas></div>
+<div class="panel lab-panel">
+<div class="spatial-controls"><div class="tool-actions"><button id="spatial-play">Play timeline</button><button class="secondary" id="spatial-reset">Reset scene</button></div>
+<label class="control" for="spatial-time">Timeline <output id="spatial-clock">18%</output><input id="spatial-time" type="range" min="0" max="100" value="18"></label>
+<label class="control" for="spatial-zoom">Zoom<input id="spatial-zoom" type="range" min=".65" max="1.8" step=".05" value="1"></label>
+<div class="tool-actions"><button class="secondary" id="spatial-turn-left">Rotate left</button><button class="secondary" id="spatial-turn-right">Rotate right</button><button class="secondary" id="spatial-top">Top view</button></div></div>
+<label class="control" for="variable">Turns around tube<output id="variable-value">3</output><input id="variable" type="range" min="1" max="8" step="1" value="3"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="3">Default</button><button class="secondary" data-value="8">High</button></div>
+<div class="measure">Path windings per loop<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>A helix winds on the surface of a torus with a major radius of 1.24 units. The timeline moves a marker along the path. The wireframe shows the fixed supporting torus. Tube radius is 0.5.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../torsion-surface-fine-ribbon/" >Fine Ribbon</a><a href="../torsion-surface-paper-twist/" >Paper Twist</a><a href="../torsion-surface-silk-turn/" >Silk Turn</a><a href="../torsion-surface-steel-tape/" >Steel Tape</a><a href="../torsion-surface-gallery-ribbon/" >Gallery Ribbon</a><a href="../torsion-surface-canopy-sheet/" >Canopy Sheet</a><a href="../torsion-surface-atrium-ribbon/" >Atrium Ribbon</a><a href="../torsion-surface-broad-helicoid/" >Broad Helicoid</a><a href="../torsion-surface-pavilion-ribbon/" >Pavilion Ribbon</a><a href="../torsion-surface-wide-helicoid/" >Wide Helicoid</a><a href="../twisted-torus-slim-toroid/" >Slim Toroid</a><a href="../twisted-torus-coiled-ring/" >Coiled Ring</a><a href="../twisted-torus-orbit-jewelry/" >Orbit Jewelry</a><a href="../twisted-torus-braided-ring/" >Braided Ring</a><a href="../twisted-torus-balanced-donut/" >Balanced Donut</a><a href="../twisted-torus-tubular-ring/" >Tubular Ring</a><a href="../twisted-torus-atrium-toroid/" >Atrium Toroid</a><a href="../twisted-torus-deep-torus/" >Deep Torus</a><a href="../twisted-torus-heavy-ring/" >Heavy Ring</a><a href="../twisted-torus-full-toroid/" aria-current="page">Full Toroid</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

@@ -1,5 +1,5 @@
-import {collections,labs} from './labs.mjs?v=400';
-import {paintPreview} from './gallery-art.mjs?v=400';
+import {collections,labs} from './labs.mjs?v=500';
+import {paintPreview} from './gallery-art.mjs?v=500';
 import {exhibits,solve,turn} from './models.mjs';
 import {render} from './scene.mjs';
 

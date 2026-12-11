@@ -2,13 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thin Test Wire | New Projects</title><meta name="description" content="Cross-section (mm²) · 1.5">
 <meta property="og:title" content="Thin Test Wire | New Projects"><meta property="og:description" content="Cross-section (mm²) · 1.5">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body class="lab-page" data-lab="tension-strip-thin-test-wire" data-topic="materialsbench" style="--accent:#f4bf9d"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Material experiments</a>
 <section class="intro"><h1>Thin Test Wire</h1><p>Cross-section (mm²) · 1.5</p></section></div>
 <section class="lab-workbench" aria-label="Stress and strain">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="Thin Test Wire visualization"></canvas></div>
 <div class="panel lab-panel">
+
 <label class="control" for="variable">Load (N)<output id="variable-value">150</output><input id="variable" type="range" min="10" max="450" step="5" value="150"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="10">Low</button><button class="secondary" data-value="150">Default</button><button class="secondary" data-value="450">High</button></div>
 <div class="measure">Normal stress (MPa)<output id="lab-result" aria-live="off"></output></div>
@@ -16,11 +17,14 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>Uniform axial stress is force divided by cross-sectional area. The ideal bar shows the stress as a color indicator. It does not model yielding or material failure. Cross-section (mm²) is 1.5. Illustrative inputs.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../tension-strip-thin-test-wire/" aria-current="page">Thin Test Wire</a><a href="../tension-strip-fiber-bundle/" >Fiber Bundle</a><a href="../tension-strip-metal-ribbon/" >Metal Ribbon</a><a href="../tension-strip-narrow-strip/" >Narrow Strip</a><a href="../tension-strip-small-rod/" >Small Rod</a><a href="../tension-strip-tie-bar/" >Tie Bar</a><a href="../tension-strip-flat-coupon/" >Flat Coupon</a><a href="../tension-strip-wide-coupon/" >Wide Coupon</a><a href="../tension-strip-heavy-rod/" >Heavy Rod</a><a href="../tension-strip-full-section/" >Full Section</a><a href="../elastic-extension-soft-coil/" >Soft Coil</a><a href="../elastic-extension-light-return-spring/" >Light Return Spring</a><a href="../elastic-extension-instrument-spring/" >Instrument Spring</a><a href="../elastic-extension-hinge-spring/" >Hinge Spring</a><a href="../elastic-extension-seat-spring-model/" >Seat Spring Model</a><a href="../elastic-extension-bench-coil/" >Bench Coil</a><a href="../elastic-extension-suspension-sample/" >Suspension Sample</a><a href="../elastic-extension-clamp-spring/" >Clamp Spring</a><a href="../elastic-extension-punch-return/" >Punch Return</a><a href="../elastic-extension-die-spring-model/" >Die Spring Model</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=400"></script><script type="module" src="../project-tools.mjs?v=400"></script></body></html>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

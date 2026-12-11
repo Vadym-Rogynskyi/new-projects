@@ -1,3 +1,4 @@
+import {spatialTopics,spatialLabs} from './spatial-models.mjs';
 import {galleryCollections,galleryModels} from './gallery-collection.mjs';
 import {scenarioTopics,scenarioLabs} from './scenarios.mjs';
 import {newCollections,newLabs} from './expansions.mjs';
@@ -14,6 +15,7 @@ const total=values=>values.reduce((a,b)=>a+b,0);
 export const collections = {
   ...newCollections,
   ...scenarioTopics,
+  ...spatialTopics,
   ...galleryCollections,
   signals:['Signal & sound','#7edbd7','Waveforms'],
   fields:['Fields & surfaces','#f6ad75','Heatmaps'],
@@ -76,7 +78,8 @@ export const labs = [
  ['funnel-lab','Funnel Lab','business','Trace the effect of checkout completion on the whole funnel.','Checkout completion (%)',10,100,1,62,'Purchases per 1,000 visits','Of 1,000 visits, 40% view an item and 25% of those start checkout. A configurable share of those sessions becomes a purchase.',k=>bars(k,[1000,400,100,k],0,['Visits','Item views','Checkouts','Purchases'])],
  ...newLabs,
  ...scenarioLabs,
- ...galleryModels
+ ...galleryModels,
+ ...spatialLabs
 ];
 
 function network(value,edges,highlight){return {value,edges,highlight};}

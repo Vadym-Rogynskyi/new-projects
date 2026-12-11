@@ -2,13 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Valley Morning Profile | New Projects</title><meta name="description" content="Altitude and temperature. The starting temperature at zero altitude is 11°C.">
 <meta property="og:title" content="Valley Morning Profile | New Projects"><meta property="og:description" content="Altitude and temperature. The starting temperature at zero altitude is 11°C.">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body class="lab-page" data-lab="temperature-profile-valley-morning-profile" data-topic="weather" style="--accent:#a4dbc2"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Atmosphere & climate</a>
 <section class="intro"><h1>Valley Morning Profile</h1><p>Altitude and temperature. The starting temperature at zero altitude is 11°C.</p></section></div>
 <section class="lab-workbench" aria-label="Idealized atmospheric models">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="Valley Morning Profile visualization"></canvas></div>
 <div class="panel lab-panel">
+
 <label class="control" for="variable">Altitude (km)<output id="variable-value">2</output><input id="variable" type="range" min="0" max="5" step="0.05" value="2"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0">Low</button><button class="secondary" data-value="2">Default</button><button class="secondary" data-value="5">High</button></div>
 <div class="measure">Modeled temperature (°C)<output id="lab-result" aria-live="off"></output></div>
@@ -16,11 +17,14 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The scenario assumes a uniform lapse rate of 6.5°C per kilometer. Actual atmospheric lapse rates vary. The starting temperature at zero altitude is 11°C. All inputs are illustrative.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../temperature-profile-cool-dawn-profile/" >Cool Dawn Profile</a><a href="../temperature-profile-autumn-profile/" >Autumn Profile</a><a href="../temperature-profile-valley-morning-profile/" aria-current="page">Valley Morning Profile</a><a href="../temperature-profile-coastal-profile/" >Coastal Profile</a><a href="../temperature-profile-cloudy-lowland-profile/" >Cloudy Lowland Profile</a><a href="../temperature-profile-mild-spring-profile/" >Mild Spring Profile</a><a href="../temperature-profile-plateau-profile/" >Plateau Profile</a><a href="../temperature-profile-dry-afternoon-profile/" >Dry Afternoon Profile</a><a href="../temperature-profile-hot-valley-profile/" >Hot Valley Profile</a><a href="../temperature-profile-heatwave-profile/" >Heatwave Profile</a><a href="../wind-power-density-thin-air-flux/" >Thin Air Flux</a><a href="../wind-power-density-high-steppe-flux/" >High Steppe Flux</a><a href="../wind-power-density-upland-flux/" >Upland Flux</a><a href="../wind-power-density-dry-ridge-flux/" >Dry Ridge Flux</a><a href="../wind-power-density-foothill-flux/" >Foothill Flux</a><a href="../wind-power-density-warm-meadow-flux/" >Warm Meadow Flux</a><a href="../wind-power-density-coastal-plain-flux/" >Coastal Plain Flux</a><a href="../wind-power-density-standard-density-flux/" >Standard Density Flux</a><a href="../wind-power-density-cool-shore-flux/" >Cool Shore Flux</a><a href="../wind-power-density-dense-winter-air-flux/" >Dense Winter Air Flux</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

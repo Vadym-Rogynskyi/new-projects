@@ -1,6 +1,6 @@
-import {paintPreview} from './gallery-art.mjs?v=400';
-import {labs,collections} from './labs.mjs?v=400';
-import {draw} from './lab-view.mjs?v=400';
+import {paintPreview} from './gallery-art.mjs?v=500';
+import {labs,collections} from './labs.mjs?v=500';
+import {draw} from './lab-view.mjs?v=500';
 import {exhibits,solve,turn} from './models.mjs';
 import {render} from './scene.mjs';
 
@@ -63,7 +63,7 @@ document.querySelector('#exhibits').addEventListener('click',event=>{
   get('preview-description').textContent=(lab??mechanism)[lab?3:2];
   get('preview-label').textContent=lab?lab[4]:'Cycle angle';
   get('preview-metric').textContent=lab?lab[9]:mechanism[7];
-  get('preview-chart-option').hidden=!lab;
+  get('preview-chart-option').hidden=!lab||Boolean(lab[11](lab[8]).spatial);
   open.href=button.parentElement.querySelector('.card').href;
   chart.checked=false;
   slider.min=lab?lab[5]:0;slider.max=lab?lab[6]:360;slider.step=lab?lab[7]:1;

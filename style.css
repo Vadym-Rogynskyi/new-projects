@@ -144,3 +144,18 @@ footer{margin:30px auto 0;padding:20px 0 30px;border-top:1px solid var(--line)}
 .compare-side output{color:var(--accent);font-variant-numeric:tabular-nums}
 .compare-side a{font-size:.85rem;color:var(--muted)}
 @media(max-width:550px){.compare-grid{grid-template-columns:1fr}.compare-side canvas{height:140px}.gallery-actions button{margin-left:0}}
+.spatial-page .lab-visual{background:radial-gradient(ellipse at 45% 56%,#263656,#091625 75%)}
+.spatial-page #visual{height:clamp(380px,63vh,710px);cursor:grab;touch-action:none}
+.spatial-page #visual:active{cursor:grabbing}
+.spatial-controls{display:grid;gap:11px;padding-bottom:17px;border-bottom:1px solid var(--line)}
+.spatial-controls .tool-actions{gap:6px}
+.spatial-controls button{font-size:.77rem;padding:7px 9px}
+#experiment-details{margin-top:18px;border:1px solid var(--line);background:#101b2a}
+#experiment-details summary{cursor:pointer;padding:14px 18px;font:1.3rem Georgia}
+.experiment-body{padding:0 18px 16px}
+.experiment-body p{margin:.25rem 0 .85rem}
+.experiment-stats{display:flex;align-items:flex-start;gap:14px 24px;flex-wrap:wrap;margin-bottom:14px;font-size:.86rem;color:var(--muted)}
+.experiment-stats output{display:block;color:var(--accent);font:1.1rem Georgia;margin-top:3px}
+.experiment-body table{border-collapse:collapse;width:100%;text-align:left;font-size:.86rem}
+.experiment-body th,.experiment-body td{padding:8px;border-top:1px solid #425371;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.spatial-page #visual{height:335px}.experiment-body th,.experiment-body td{padding:6px;font-size:.76rem}}

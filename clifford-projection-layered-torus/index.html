@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layered Torus | New Projects</title><meta name="description" content="4D camera distance · 2">
+<meta property="og:title" content="Layered Torus | New Projects"><meta property="og:description" content="4D camera distance · 2">
+<link rel="stylesheet" href="../style.css?v=500"></head>
+<body class="lab-page spatial-page" data-lab="clifford-projection-layered-torus" data-topic="fourspace" style="--accent:#f4b3e6"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Four-dimensional geometry</a>
+<section class="intro"><h1>Layered Torus</h1><p>4D camera distance · 2</p></section></div>
+<section class="lab-workbench" aria-label="Projected 4D coordinates">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Layered Torus visualization"></canvas></div>
+<div class="panel lab-panel">
+<div class="spatial-controls"><div class="tool-actions"><button id="spatial-play">Play timeline</button><button class="secondary" id="spatial-reset">Reset scene</button></div>
+<label class="control" for="spatial-time">Timeline <output id="spatial-clock">18%</output><input id="spatial-time" type="range" min="0" max="100" value="18"></label>
+<label class="control" for="spatial-zoom">Zoom<input id="spatial-zoom" type="range" min=".65" max="1.8" step=".05" value="1"></label>
+<div class="tool-actions"><button class="secondary" id="spatial-turn-left">Rotate left</button><button class="secondary" id="spatial-turn-right">Rotate right</button><button class="secondary" id="spatial-top">Top view</button></div></div>
+<label class="control" for="variable">First circle radius<output id="variable-value">0.71</output><input id="variable" type="range" min="0.2" max="0.95" step="0.01" value="0.71"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.2">Low</button><button class="secondary" data-value="0.71">Default</button><button class="secondary" data-value="0.95">High</button></div>
+<div class="measure">Second circle radius<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Points (r cos u, r sin u, s cos v, s sin v) satisfy r² + s² = 1 and lie on a product of circles in four dimensions. They rotate in x–w over the timeline and are then projected to three dimensions. 4D camera distance is 2.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../hypercube-rotation-close-tesseract/" >Close Tesseract</a><a href="../hypercube-rotation-deep-tesseract/" >Deep Tesseract</a><a href="../hypercube-rotation-gallery-hypercube/" >Gallery Hypercube</a><a href="../hypercube-rotation-angular-tesseract/" >Angular Tesseract</a><a href="../hypercube-rotation-projected-cubes/" >Projected Cubes</a><a href="../hypercube-rotation-spatial-hypercube/" >Spatial Hypercube</a><a href="../hypercube-rotation-wide-tesseract/" >Wide Tesseract</a><a href="../hypercube-rotation-soft-perspective-tesseract/" >Soft Perspective Tesseract</a><a href="../hypercube-rotation-distant-hypercube/" >Distant Hypercube</a><a href="../hypercube-rotation-long-lens-tesseract/" >Long Lens Tesseract</a><a href="../clifford-projection-near-clifford-torus/" >Near Clifford Torus</a><a href="../clifford-projection-curved-projection/" >Curved Projection</a><a href="../clifford-projection-clifford-window-study/" >Clifford Window Study</a><a href="../clifford-projection-layered-torus/" aria-current="page">Layered Torus</a><a href="../clifford-projection-winding-surface/" >Winding Surface</a><a href="../clifford-projection-balanced-clifford-torus/" >Balanced Clifford Torus</a><a href="../clifford-projection-wide-clifford-field/" >Wide Clifford Field</a><a href="../clifford-projection-deep-clifford-field/" >Deep Clifford Field</a><a href="../clifford-projection-far-clifford-surface/" >Far Clifford Surface</a><a href="../clifford-projection-distant-clifford-torus/" >Distant Clifford Torus</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

@@ -2,13 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lightness Ramp | New Projects</title><meta name="description" content="Adjust the midpoint of a five-stop HSL ramp.">
 <meta property="og:title" content="Lightness Ramp | New Projects"><meta property="og:description" content="Adjust the midpoint of a five-stop HSL ramp.">
-<link rel="stylesheet" href="../style.css?v=300"></head>
+<link rel="stylesheet" href="../style.css?v=500"></head>
 <body class="lab-page" data-lab="lightness-ramp" data-topic="color" style="--accent:#f7a6c0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Color & perception</a>
 <section class="intro"><h1>Lightness Ramp</h1><p>Adjust the midpoint of a five-stop HSL ramp.</p></section></div>
 <section class="lab-workbench" aria-label="Color studies">
 <div class="lab-visual"><canvas id="visual" role="img" aria-label="Lightness Ramp visualization"></canvas></div>
 <div class="panel lab-panel">
+
 <label class="control" for="variable">Midpoint lightness (%)<output id="variable-value">50</output><input id="variable" type="range" min="25" max="75" step="1" value="50"></label>
 <div class="preset" aria-label="Preset settings"><button class="secondary" data-value="25">Low</button><button class="secondary" data-value="50">Default</button><button class="secondary" data-value="75">High</button></div>
 <div class="measure">Midpoint lightness (%)<output id="lab-result" aria-live="off"></output></div>
@@ -16,11 +17,14 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The five swatches use the same hue and saturation, with lightness spaced 10 percentage points apart.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<section class="project-tools" aria-labelledby="project-tools-title">
+<details id="experiment-details"><summary>Experiment data and checkpoints</summary>
+<div class="experiment-body"><p>Compare the current setting with checkpoints along the model’s input range.</p>
+<div class="experiment-stats"><span>Input → output <output id="experiment-current"></output></span><span>Sampled output range <output id="experiment-range"></output></span><span>Settings sampled <output id="experiment-count"></output></span><button class="secondary" id="experiment-refresh">Refresh from controls</button></div>
+<table><thead><tr><th id="experiment-input-label" scope="col">Input</th><th id="experiment-output-label" scope="col">Output</th><th scope="col">Change vs current</th></tr></thead><tbody id="experiment-samples"></tbody></table></div></details><section class="project-tools" aria-labelledby="project-tools-title">
 <h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
 <button class="secondary" id="save-project" aria-pressed="false">Save project</button>
 <button class="secondary" id="capture-baseline">Pin current result</button>
 <button class="secondary" id="export-sweep">Download sweep CSV</button>
 </div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
 <p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../hue-wheel/" >Hue Wheel</a><a href="../split-palette/" >Split Palette</a><a href="../lightness-ramp/" aria-current="page">Lightness Ramp</a><a href="../chroma-ramp/" >Saturation Ramp</a><a href="../hue-steps/" >Hue Steps</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>
+<script type="module" src="../lab-view.mjs?v=500"></script><script type="module" src="../project-tools.mjs?v=500"></script><script type="module" src="../experiment-details.mjs?v=500"></script></body></html>

@@ -1,7 +1,7 @@
 import {galleryArtwork} from './gallery-collection.mjs';
 import {scenarioArtwork} from './scenarios.mjs?v=gallery';
-import {collections} from './labs.mjs?v=400';
-import {draw} from './lab-view.mjs?v=400';
+import {collections} from './labs.mjs?v=500';
+import {draw} from './lab-view.mjs?v=500';
 
 const palette=['#ffd071','#a9ecab','#82ddb8','#8edeff','#9cb8ff','#bbacff','#f4a7e6','#ffa291','#ffbb87','#f0de9a'];
 const clamp=x=>Math.max(0,Math.min(1,x));
@@ -9,7 +9,7 @@ const clean=n=>new Intl.NumberFormat('en',{maximumSignificantDigits:4}).format(n
 
 export function paintPreview(canvas,lab,value){
   const art=galleryArtwork.get(lab[0])??scenarioArtwork.get(lab[0]), result=lab[11](value);
-  if(!art){draw(canvas,result,lab[2],false);return;}
+  if(!art){draw(canvas,result,lab[2],canvas.id!=='preview-model'&&!canvas.id.startsWith('compare-canvas-'));return;}
   const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2);
   if(!w||!h)return;
   if(canvas.width!==Math.round(w*d)||canvas.height!==Math.round(h*d)){
