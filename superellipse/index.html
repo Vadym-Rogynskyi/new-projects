@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Superellipse Studio | New Projects</title><meta name="description" content="Morph a diamond into a rounded rectangle.">
+<meta property="og:title" content="Superellipse Studio | New Projects"><meta property="og:description" content="Morph a diamond into a rounded rectangle.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="superellipse" data-topic="geometry" style="--accent:#c5a8ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Geometry & curves</a>
+<section class="intro"><h1>Superellipse Studio</h1><p>Morph a diamond into a rounded rectangle.</p></section></div>
+<section class="lab-workbench" aria-label="Parametric drawings">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Superellipse Studio visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Exponent<output id="variable-value">2.6</output><input id="variable" type="range" min="1" max="8" step="0.1" value="2.6"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="2.6">Default</button><button class="secondary" data-value="8">High</button></div>
+<div class="measure">Diagonal coordinate<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>For |x|^n + |y|^n = 1, the coordinate on the positive diagonal is 2^(−1/n).</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../superellipse/" aria-current="page">Superellipse Studio</a><a href="../log-spiral/" >Logarithmic Spiral</a><a href="../cardioid/" >Cardioid Family</a><a href="../bezier-ribbon/" >Bézier Ribbon</a><a href="../cycloid-trace/" >Cycloid Trace</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alias Station | New Projects</title><meta name="description" content="Compare a signal with what its samples can distinguish.">
+<meta property="og:title" content="Alias Station | New Projects"><meta property="og:description" content="Compare a signal with what its samples can distinguish.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="sample-alias" data-topic="signals" style="--accent:#7edbd7"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Signal & sound</a>
+<section class="intro"><h1>Alias Station</h1><p>Compare a signal with what its samples can distinguish.</p></section></div>
+<section class="lab-workbench" aria-label="Waveforms">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Alias Station visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Input frequency (Hz)<output id="variable-value">7</output><input id="variable" type="range" min="1" max="18" step="0.25" value="7"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="7">Default</button><button class="secondary" data-value="18">High</button></div>
+<div class="measure">Baseband alias (Hz)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>At 10 samples per second, f and its folding into 0–5 Hz have the same sampled frequency magnitude. The fine line is the input and the dots are the samples.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../beat-pattern/" >Beat Pattern</a><a href="../pulse-width/" >Pulse Width</a><a href="../standing-string/" >Standing String</a><a href="../exponential-echo/" >Exponential Echo</a><a href="../sample-alias/" aria-current="page">Alias Station</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

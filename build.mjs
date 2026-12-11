@@ -1,18 +1,31 @@
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {exhibits} from './models.mjs';
+import {collections,labs,references} from './labs.mjs';
 
-const structure=(title,desc,prefix,body,content)=>`<!doctype html>
+const structure=(title,desc,prefix,body,content,scripts=['app.mjs'])=>`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title} | New Projects</title><meta name="description" content="${desc}">
 <meta property="og:title" content="${title} | New Projects"><meta property="og:description" content="${desc}">
 <link rel="stylesheet" href="${prefix}style.css"></head>
-<body ${body}><header><a class="brand" href="${prefix}index.html"><span aria-hidden="true">⚙</span>New Projects</a><a href="${prefix}index.html#exhibits">All exhibits</a></header>
-<main>${content}</main><footer>Designed by Vadym Rogynskyi · Interactive kinematics collection</footer>
-<script type="module" src="${prefix}app.mjs"></script></body></html>`;
+<body ${body}><header><a class="brand" href="${prefix}index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="${prefix}index.html#exhibits">All exhibits</a></header>
+<main>${content}</main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+${scripts.map(script=>`<script type="module" src="${prefix}${script}"></script>`).join('')}</body></html>`;
 
-const cards=exhibits.map(([id,title,desc,,,,,,,color])=>`<a class="card" style="--accent:${color}" href="${id}/"><canvas data-model="${id}" aria-hidden="true"></canvas><div><h3>${title}</h3><p>${desc}</p></div></a>`).join('\n');
-const description='Ten interactive 3D exhibits about how machines transmit and transform motion.';
-writeFileSync('index.html',structure('Mechanical Motion',description,'','',`<section class="home-hero"><div><h1>New Projects</h1><p>${description} Run each mechanism, change its geometry and read the output over one cycle.</p><a class="cta" href="#exhibits">Browse exhibits</a></div><canvas data-model="four-bar" aria-label="Perspective rendering of a four-bar linkage"></canvas></section><h2 class="gallery-title" id="exhibits">Explore the cabinet</h2><div class="gallery">${cards}</div>`));
+const card=(id,title,desc,attr,color)=>`<a class="card" style="--accent:${color}" href="${id}/"><canvas ${attr}="${id}" aria-hidden="true"></canvas><div><h3>${title}</h3><p>${desc}</p></div></a>`;
+const section=(id,title,color,format,cards)=>`<section class="collection" data-collection="${id}" style="--accent:${color}">
+<div class="collection-title"><h2>${title}</h2><span>${format}</span></div><div class="gallery">${cards}</div></section>`;
+const allCollections={...collections,mechanics:['Mechanical motion','#f5b66b','3D mechanisms']};
+const gallery=Object.entries(allCollections).map(([id,[title,color,format]])=>section(id,title,color,format,
+ id==='mechanics'
+   ? exhibits.map(([slug,name,desc,,,,,,,tone])=>card(slug,name,desc,'data-model',tone)).join('\n')
+   : labs.filter(row=>row[2]===id).map(([slug,name,,desc])=>card(slug,name,desc,'data-lab-preview',color)).join('\n')
+ )).join('\n');
+const options=Object.entries(allCollections).map(([id,[title]])=>`<option value="${id}">${title}</option>`).join('');
+const description='Explore 50 interactive projects across science, design and business.';
+writeFileSync('index.html',structure('Project Gallery',description,'','class="catalogue"',`<section class="home-hero"><div><h1>New Projects</h1><p>${description} Change a variable, run an experiment, and see what happens.</p><a class="cta" href="#exhibits">Explore 50 projects</a></div>
+<div class="hero-installation" aria-hidden="true"><canvas class="hero-primary" data-model="four-bar"></canvas><canvas class="hero-field" data-lab-preview="two-source-field"></canvas><canvas class="hero-hues" data-lab-preview="hue-steps"></canvas></div></section>
+<section id="exhibits"><div class="filters"><label>Find a project<input id="project-search" type="search" placeholder="Search projects"></label><label>Topic<select id="project-category"><option value="all">All topics</option>${options}</select></label><output id="search-count" role="status">50 of 50 projects</output></div>
+<p id="no-projects" hidden>No projects match. Try a different search or topic.</p>${gallery}</section>`,['app.mjs','lab-view.mjs']));
 
 for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exhibits){
   const navigation=exhibits.map(([slug,name])=>`<a href="../${slug}/" ${slug===id?'aria-current="page"':''}>${name}</a>`).join('');
@@ -35,4 +48,25 @@ for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exh
 <nav aria-label="Other mechanisms">${navigation}</nav>`;
   mkdirSync(id,{recursive:true});
   writeFileSync(id+'/index.html',structure(title,desc,'../',`data-exhibit="${id}" style="--accent:${color}"`,content));
+}
+
+for(const [id,title,category,description,setting,min,max,step,initial,metric,notes] of labs){
+  const [group,color,format]=collections[category];
+  const navigation=labs.filter(lab=>lab[2]===category).map(([slug,name])=>`<a href="../${slug}/" ${slug===id?'aria-current="page"':''}>${name}</a>`).join('');
+  const source=references[id];
+  const content=`<div class="lab-heading"><a href="../#exhibits">${group}</a>
+<section class="intro"><h1>${title}</h1><p>${description}</p></section></div>
+<section class="lab-workbench" aria-label="${format}">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="${title} visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">${setting}<output id="variable-value">${initial}</output><input id="variable" type="range" min="${min}" max="${max}" step="${step}" value="${initial}"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="${min}">Low</button><button class="secondary" data-value="${initial}">Default</button><button class="secondary" data-value="${max}">High</button></div>
+<div class="measure">${metric}<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>${notes}</p></div><div><p>${category==='business'?'Illustrative scenario with invented inputs.':'Interactive model using the assumptions shown here.'}</p>${source?`<p><a href="${source[1]}">${source[0]}</a></p>`:''}</div></section>
+<nav aria-label="Explore related projects">${navigation}</nav>`;
+  mkdirSync(id,{recursive:true});
+  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,['lab-view.mjs']));
 }

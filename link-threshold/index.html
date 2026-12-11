@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Link Threshold | New Projects</title><meta name="description" content="Reveal links whose weight meets the cutoff.">
+<meta property="og:title" content="Link Threshold | New Projects"><meta property="og:description" content="Reveal links whose weight meets the cutoff.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="link-threshold" data-topic="networks" style="--accent:#92d4a3"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Networks & routes</a>
+<section class="intro"><h1>Link Threshold</h1><p>Reveal links whose weight meets the cutoff.</p></section></div>
+<section class="lab-workbench" aria-label="Node diagrams">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Link Threshold visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Minimum weight<output id="variable-value">4</output><input id="variable" type="range" min="1" max="10" step="0.5" value="4"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="4">Default</button><button class="secondary" data-value="10">High</button></div>
+<div class="measure">Visible links<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The original edge weights are 2, 4, 6, 8 and 10. Moving the threshold filters them without changing the network layout.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../route-choice/" >Route Choice</a><a href="../bridge-capacity/" >Bridge Capacity</a><a href="../parallel-flow/" >Parallel Flow</a><a href="../link-threshold/" aria-current="page">Link Threshold</a><a href="../route-reliability/" >Route Reliability</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

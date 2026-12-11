@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Standing String | New Projects</title><meta name="description" content="See how higher modes add nodes to a fixed string.">
+<meta property="og:title" content="Standing String | New Projects"><meta property="og:description" content="See how higher modes add nodes to a fixed string.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="standing-string" data-topic="signals" style="--accent:#7edbd7"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Signal & sound</a>
+<section class="intro"><h1>Standing String</h1><p>See how higher modes add nodes to a fixed string.</p></section></div>
+<section class="lab-workbench" aria-label="Waveforms">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Standing String visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Harmonic number<output id="variable-value">3</output><input id="variable" type="range" min="1" max="8" step="1" value="3"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="3">Default</button><button class="secondary" data-value="8">High</button></div>
+<div class="measure">Interior nodes<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>A fixed string in mode n has displacement proportional to sin(nπx) along its normalized length. The endpoints and n − 1 interior points are nodes.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../beat-pattern/" >Beat Pattern</a><a href="../pulse-width/" >Pulse Width</a><a href="../standing-string/" aria-current="page">Standing String</a><a href="../exponential-echo/" >Exponential Echo</a><a href="../sample-alias/" >Alias Station</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Route Reliability | New Projects</title><meta name="description" content="Compare a redundant path with a single point of failure.">
+<meta property="og:title" content="Route Reliability | New Projects"><meta property="og:description" content="Compare a redundant path with a single point of failure.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="route-reliability" data-topic="networks" style="--accent:#92d4a3"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Networks & routes</a>
+<section class="intro"><h1>Route Reliability</h1><p>Compare a redundant path with a single point of failure.</p></section></div>
+<section class="lab-workbench" aria-label="Node diagrams">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Route Reliability visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Upper link success probability<output id="variable-value">0.74</output><input id="variable" type="range" min="0.05" max="1" step="0.01" value="0.74"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.05">Low</button><button class="secondary" data-value="0.74">Default</button><button class="secondary" data-value="1">High</button></div>
+<div class="measure">At least one path succeeds<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The upper path uses independent links with probabilities p and 0.9. The lower path succeeds with probability 0.6 × 0.8. Path failures are independent.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../route-choice/" >Route Choice</a><a href="../bridge-capacity/" >Bridge Capacity</a><a href="../parallel-flow/" >Parallel Flow</a><a href="../link-threshold/" >Link Threshold</a><a href="../route-reliability/" aria-current="page">Route Reliability</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lightness Ramp | New Projects</title><meta name="description" content="Adjust the midpoint of a five-stop HSL ramp.">
+<meta property="og:title" content="Lightness Ramp | New Projects"><meta property="og:description" content="Adjust the midpoint of a five-stop HSL ramp.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="lightness-ramp" data-topic="color" style="--accent:#f7a6c0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Color & perception</a>
+<section class="intro"><h1>Lightness Ramp</h1><p>Adjust the midpoint of a five-stop HSL ramp.</p></section></div>
+<section class="lab-workbench" aria-label="Color studies">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Lightness Ramp visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Midpoint lightness (%)<output id="variable-value">50</output><input id="variable" type="range" min="25" max="75" step="1" value="50"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="25">Low</button><button class="secondary" data-value="50">Default</button><button class="secondary" data-value="75">High</button></div>
+<div class="measure">Midpoint lightness (%)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The five swatches use the same hue and saturation, with lightness spaced 10 percentage points apart.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../hue-wheel/" >Hue Wheel</a><a href="../split-palette/" >Split Palette</a><a href="../lightness-ramp/" aria-current="page">Lightness Ramp</a><a href="../chroma-ramp/" >Saturation Ramp</a><a href="../hue-steps/" >Hue Steps</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

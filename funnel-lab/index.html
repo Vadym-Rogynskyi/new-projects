@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Funnel Lab | New Projects</title><meta name="description" content="Trace the effect of checkout completion on the whole funnel.">
+<meta property="og:title" content="Funnel Lab | New Projects"><meta property="og:description" content="Trace the effect of checkout completion on the whole funnel.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="funnel-lab" data-topic="business" style="--accent:#f2b098"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Business systems</a>
+<section class="intro"><h1>Funnel Lab</h1><p>Trace the effect of checkout completion on the whole funnel.</p></section></div>
+<section class="lab-workbench" aria-label="Scenario charts">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Funnel Lab visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Checkout completion (%)<output id="variable-value">62</output><input id="variable" type="range" min="10" max="100" step="1" value="62"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="10">Low</button><button class="secondary" data-value="62">Default</button><button class="secondary" data-value="100">High</button></div>
+<div class="measure">Purchases per 1,000 visits<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Of 1,000 visits, 40% view an item and 25% of those start checkout. A configurable share of those sessions becomes a purchase.</p></div><div><p>Illustrative scenario with invented inputs.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../capacity-gap/" >Capacity Gap</a><a href="../service-level/" >Service Level</a><a href="../capacity-mix/" >Capacity Mix</a><a href="../return-pressure/" >Return Pressure</a><a href="../funnel-lab/" aria-current="page">Funnel Lab</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

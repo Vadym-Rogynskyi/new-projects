@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaussian Field | New Projects</title><meta name="description" content="Widen a peak and inspect its cross-section by color.">
+<meta property="og:title" content="Gaussian Field | New Projects"><meta property="og:description" content="Widen a peak and inspect its cross-section by color.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="gaussian-field" data-topic="fields" style="--accent:#f6ad75"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Fields & surfaces</a>
+<section class="intro"><h1>Gaussian Field</h1><p>Widen a peak and inspect its cross-section by color.</p></section></div>
+<section class="lab-workbench" aria-label="Heatmaps">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Gaussian Field visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Width σ<output id="variable-value">0.55</output><input id="variable" type="range" min="0.2" max="1.4" step="0.05" value="0.55"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.2">Low</button><button class="secondary" data-value="0.55">Default</button><button class="secondary" data-value="1.4">High</button></div>
+<div class="measure">Half-maximum radius<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>A circular Gaussian of unit peak reaches 0.5 at σ√(2 ln 2). Coordinates run from −2 to 2.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../gaussian-field/" aria-current="page">Gaussian Field</a><a href="../two-source-field/" >Two-Source Field</a><a href="../saddle-field/" >Saddle Field</a><a href="../radial-rings/" >Radial Rings</a><a href="../polka-field/" >Crossed Grating</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

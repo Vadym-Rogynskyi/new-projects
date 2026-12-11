@@ -47,3 +47,56 @@ nav{display:flex;gap:10px;flex-wrap:wrap}nav a{padding:7px 9px;border:1px solid 
 footer{margin:30px auto 0;padding:20px 0 30px;border-top:1px solid var(--line)}
 @media(max-width:820px){header,main,footer{width:calc(100% - 30px)}.home-hero,.station,.notes{grid-template-columns:1fr}.home-hero{padding-top:34px}.home-hero canvas{height:280px}.gallery{grid-template-columns:repeat(2,1fr)}.intro{display:block;padding-top:30px}.intro p{margin-top:13px}.panel{border-left:0;border-top:1px solid var(--line)}}
 @media(max-width:430px){.gallery{grid-template-columns:1fr}.card canvas{height:165px}#machine{height:310px}}
+[hidden]{display:none!important}
+.catalogue{background:#10202d radial-gradient(ellipse at 82% 0%,#395164,transparent 38%)}
+.catalogue .home-hero h1{font-size:clamp(4.2rem,10.2vw,9rem);max-width:7ch}
+.hero-installation{position:relative;min-width:0;height:460px;perspective:850px}
+.hero-installation canvas{position:absolute;height:auto;background:#182c3d;border:1px solid #a4b9ca80;box-shadow:0 24px 65px #060c17a8}
+.hero-installation .hero-primary{width:67%;height:70%;top:12%;left:5%;transform:rotateY(-13deg) rotateZ(-7deg)}
+.hero-installation .hero-field{width:41%;height:47%;top:14%;left:56%;transform:rotateY(-18deg) rotateZ(9deg)}
+.hero-installation .hero-hues{width:51%;height:22%;bottom:10%;left:45%;transform:rotateY(-18deg) rotateZ(-5deg)}
+.filters{position:sticky;z-index:1;top:0;display:grid;grid-template-columns:minmax(160px,1fr) minmax(170px,1fr) auto;gap:14px;align-items:end;padding:14px 0;background:#10202df5;border-bottom:1px solid var(--line)}
+.filters label{font-size:.85rem;display:grid;gap:5px;color:var(--muted)}
+.filters input,.filters select,#share-url{background:#0b1826;border:1px solid #64778b;color:#fff;padding:10px;font:inherit;width:100%}
+#search-count{align-self:end;padding:10px 0;font-size:.85rem;color:var(--muted)}
+.collection{margin:26px 0 34px}
+.collection-title{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:0 0 13px;border-bottom:1px solid var(--accent);margin-bottom:12px}
+.collection-title span{font-size:.82rem;color:var(--muted)}
+.catalogue .gallery{grid-template-columns:repeat(5,minmax(0,1fr))}
+.catalogue .card{background:#0e1c29}
+.catalogue .card canvas{height:125px;background:radial-gradient(ellipse at center,#2a4052,#142330)}
+.catalogue .card div{padding:10px}
+.catalogue .card h3{font-size:1.19rem}
+.catalogue .card p{font-size:.8rem}
+.lab-page{background:radial-gradient(ellipse at 80% 0%,color-mix(in srgb,var(--accent) 18%,#17293e),#131c2c 65%)}
+.lab-heading{padding-top:24px}
+.lab-heading>a{font-size:.9rem;color:var(--accent)}
+.lab-heading .intro{padding-top:15px}
+.lab-workbench{display:grid;grid-template-columns:minmax(0,1fr) 310px;border:1px solid var(--line);background:#111f2b}
+.lab-visual{min-width:0;background:radial-gradient(ellipse at 50% 60%,#233e50,#101c2b)}
+#visual{display:block;width:100%;height:clamp(295px,49vh,540px)}
+.lab-panel .measure{padding-bottom:10px}
+.preset{display:flex;gap:6px;flex-wrap:wrap}
+.preset button{padding:6px 9px;font-size:.8rem}
+#lab-status:empty{display:none}
+#lab-status{font-size:.8rem;color:var(--muted)}
+[data-topic="color"] .lab-visual{background:#203043}
+[data-topic="fields"] .lab-visual{background:#0c1423}
+[data-topic="geometry"] .lab-visual{background:#192035}
+@media(min-width:1100px){
+ [data-topic="geometry"] .lab-panel,[data-topic="color"] .lab-panel{grid-column:1;grid-row:1;border-left:0;border-right:1px solid var(--line)}
+ [data-topic="geometry"] .lab-visual,[data-topic="color"] .lab-visual{grid-column:2;grid-row:1}
+ [data-topic="geometry"] .lab-workbench,[data-topic="color"] .lab-workbench{grid-template-columns:310px minmax(0,1fr)}
+}
+@media(max-width:1050px){.catalogue .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){
+ .hero-installation{height:280px}
+ .catalogue .home-hero h1{max-width:none}
+ .lab-workbench{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .catalogue .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .filters{grid-template-columns:1fr 1fr}
+ #search-count{grid-column:1/-1;padding:0}
+ .collection-title span{max-width:10ch;text-align:right}
+}

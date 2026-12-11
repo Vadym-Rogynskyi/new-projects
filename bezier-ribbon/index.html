@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bézier Ribbon | New Projects</title><meta name="description" content="Move the handles of a cubic Bézier curve.">
+<meta property="og:title" content="Bézier Ribbon | New Projects"><meta property="og:description" content="Move the handles of a cubic Bézier curve.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="bezier-ribbon" data-topic="geometry" style="--accent:#c5a8ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Geometry & curves</a>
+<section class="intro"><h1>Bézier Ribbon</h1><p>Move the handles of a cubic Bézier curve.</p></section></div>
+<section class="lab-workbench" aria-label="Parametric drawings">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Bézier Ribbon visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Handle height<output id="variable-value">1.2</output><input id="variable" type="range" min="0.15" max="2" step="0.05" value="1.2"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.15">Low</button><button class="secondary" data-value="1.2">Default</button><button class="secondary" data-value="2">High</button></div>
+<div class="measure">Curve height at midpoint<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The two inner control points share height h and both endpoints have height zero. The cubic’s midpoint height is 3h/4.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../superellipse/" >Superellipse Studio</a><a href="../log-spiral/" >Logarithmic Spiral</a><a href="../cardioid/" >Cardioid Family</a><a href="../bezier-ribbon/" aria-current="page">Bézier Ribbon</a><a href="../cycloid-trace/" >Cycloid Trace</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

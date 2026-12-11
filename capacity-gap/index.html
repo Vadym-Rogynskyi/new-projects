@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capacity Gap | New Projects</title><meta name="description" content="See when a growing backlog starts to shrink.">
+<meta property="og:title" content="Capacity Gap | New Projects"><meta property="og:description" content="See when a growing backlog starts to shrink.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="capacity-gap" data-topic="business" style="--accent:#f2b098"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Business systems</a>
+<section class="intro"><h1>Capacity Gap</h1><p>See when a growing backlog starts to shrink.</p></section></div>
+<section class="lab-workbench" aria-label="Scenario charts">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Capacity Gap visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Daily capacity (jobs)<output id="variable-value">64</output><input id="variable" type="range" min="30" max="110" step="1" value="64"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="30">Low</button><button class="secondary" data-value="64">Default</button><button class="secondary" data-value="110">High</button></div>
+<div class="measure">Backlog after 14 days (jobs)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The synthetic queue starts with 120 jobs and receives 70 jobs per day. Backlog after each day is bounded below by zero.</p></div><div><p>Illustrative scenario with invented inputs.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../capacity-gap/" aria-current="page">Capacity Gap</a><a href="../service-level/" >Service Level</a><a href="../capacity-mix/" >Capacity Mix</a><a href="../return-pressure/" >Return Pressure</a><a href="../funnel-lab/" >Funnel Lab</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

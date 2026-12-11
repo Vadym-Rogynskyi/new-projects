@@ -1,7 +1,11 @@
 # New Projects
 
-Ten standalone exhibits on mechanical motion. Each exhibit has a perspective model, an adjustable mechanism parameter, a playback timeline and a plot of the calculated output over one cycle. The models use idealized geometry in arbitrary length units.
+A gallery of 50 interactive projects across nine topics. The ten original mechanical exhibits use perspective 3D models. The forty additional labs include waveforms, heatmaps, parametric drawings, node diagrams, color studies, distributions, comparison plots and business scenario charts.
 
-Serve the folder with `python3 -m http.server 8000` and open http://localhost:8000. The website has no runtime dependencies. Run `node build.mjs` to regenerate the index and exhibit pages after editing content in `models.mjs`.
+Each new lab has a calculated readout, presets, an automated parameter sweep and a URL that can reopen a selected setting. Business exhibits use illustrative inputs.
 
-GitHub Pages can serve the root of the main branch directly. The public collection is designed as a single shareable entry point with individual exhibit URLs.
+## Run locally
+
+Serve the folder with `python3 -m http.server 8000` and open http://localhost:8000. The site has no runtime dependencies.
+
+Edit the lab definitions in `labs.mjs` or mechanism definitions in `models.mjs`, then run `node build.mjs` to regenerate the homepage and individual HTML pages. GitHub Pages serves the root of the main branch.

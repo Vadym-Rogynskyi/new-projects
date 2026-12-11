@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Route Choice | New Projects</title><meta name="description" content="Find when a cheaper link changes the shortest route.">
+<meta property="og:title" content="Route Choice | New Projects"><meta property="og:description" content="Find when a cheaper link changes the shortest route.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="route-choice" data-topic="networks" style="--accent:#92d4a3"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Networks & routes</a>
+<section class="intro"><h1>Route Choice</h1><p>Find when a cheaper link changes the shortest route.</p></section></div>
+<section class="lab-workbench" aria-label="Node diagrams">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Route Choice visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Upper link cost<output id="variable-value">5</output><input id="variable" type="range" min="1" max="12" step="0.5" value="5"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="5">Default</button><button class="secondary" data-value="12">High</button></div>
+<div class="measure">Shortest path cost<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The upper route costs k + 3. The lower route costs 9. The highlighted route has the lower total.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../route-choice/" aria-current="page">Route Choice</a><a href="../bridge-capacity/" >Bridge Capacity</a><a href="../parallel-flow/" >Parallel Flow</a><a href="../link-threshold/" >Link Threshold</a><a href="../route-reliability/" >Route Reliability</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

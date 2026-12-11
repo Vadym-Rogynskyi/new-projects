@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hue Wheel | New Projects</title><meta name="description" content="Rotate the base hue and its complementary hue.">
+<meta property="og:title" content="Hue Wheel | New Projects"><meta property="og:description" content="Rotate the base hue and its complementary hue.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="hue-wheel" data-topic="color" style="--accent:#f7a6c0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Color & perception</a>
+<section class="intro"><h1>Hue Wheel</h1><p>Rotate the base hue and its complementary hue.</p></section></div>
+<section class="lab-workbench" aria-label="Color studies">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Hue Wheel visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Base hue (degrees)<output id="variable-value">35</output><input id="variable" type="range" min="0" max="360" step="1" value="35"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0">Low</button><button class="secondary" data-value="35">Default</button><button class="secondary" data-value="360">High</button></div>
+<div class="measure">Complement hue (degrees)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>In HSL coordinates a complementary hue is 180° away. Equal HSL lightness can look different across hues.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../hue-wheel/" aria-current="page">Hue Wheel</a><a href="../split-palette/" >Split Palette</a><a href="../lightness-ramp/" >Lightness Ramp</a><a href="../chroma-ramp/" >Saturation Ramp</a><a href="../hue-steps/" >Hue Steps</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

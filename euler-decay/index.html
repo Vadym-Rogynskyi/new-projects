@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Euler Decay | New Projects</title><meta name="description" content="See how step size changes a numerical decay curve.">
+<meta property="og:title" content="Euler Decay | New Projects"><meta property="og:description" content="See how step size changes a numerical decay curve.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="euler-decay" data-topic="methods" style="--accent:#9abaff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Numerical methods</a>
+<section class="intro"><h1>Euler Decay</h1><p>See how step size changes a numerical decay curve.</p></section></div>
+<section class="lab-workbench" aria-label="Comparison plots">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Euler Decay visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Step count<output id="variable-value">6</output><input id="variable" type="range" min="2" max="32" step="1" value="6"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="2">Low</button><button class="secondary" data-value="6">Default</button><button class="secondary" data-value="32">High</button></div>
+<div class="measure">Error at t = 2<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Forward Euler multiplies the state by 1 − h at each step for y′ = −y. The exact trajectory is e^(−t).</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../midpoint-area/" >Midpoint Area</a><a href="../trapezoid-area/" >Trapezoid Area</a><a href="../euler-decay/" aria-current="page">Euler Decay</a><a href="../linear-sine/" >Linear Sine</a><a href="../finite-slope/" >Finite Slope</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

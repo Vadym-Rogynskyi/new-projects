@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Return Pressure | New Projects</title><meta name="description" content="Explore how returns change retained orders.">
+<meta property="og:title" content="Return Pressure | New Projects"><meta property="og:description" content="Explore how returns change retained orders.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="return-pressure" data-topic="business" style="--accent:#f2b098"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Business systems</a>
+<section class="intro"><h1>Return Pressure</h1><p>Explore how returns change retained orders.</p></section></div>
+<section class="lab-workbench" aria-label="Scenario charts">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Return Pressure visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Return rate (%)<output id="variable-value">14</output><input id="variable" type="range" min="0" max="50" step="1" value="14"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0">Low</button><button class="secondary" data-value="14">Default</button><button class="secondary" data-value="50">High</button></div>
+<div class="measure">Orders kept from 250<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The model applies one constant return percentage to every order volume. The readout shows the resulting expected number kept out of 250 orders.</p></div><div><p>Illustrative scenario with invented inputs.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../capacity-gap/" >Capacity Gap</a><a href="../service-level/" >Service Level</a><a href="../capacity-mix/" >Capacity Mix</a><a href="../return-pressure/" aria-current="page">Return Pressure</a><a href="../funnel-lab/" >Funnel Lab</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

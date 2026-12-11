@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse Width | New Projects</title><meta name="description" content="Change the duty cycle of a digital pulse.">
+<meta property="og:title" content="Pulse Width | New Projects"><meta property="og:description" content="Change the duty cycle of a digital pulse.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="pulse-width" data-topic="signals" style="--accent:#7edbd7"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Signal & sound</a>
+<section class="intro"><h1>Pulse Width</h1><p>Change the duty cycle of a digital pulse.</p></section></div>
+<section class="lab-workbench" aria-label="Waveforms">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Pulse Width visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Duty cycle<output id="variable-value">0.42</output><input id="variable" type="range" min="0.05" max="0.95" step="0.01" value="0.42"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.05">Low</button><button class="secondary" data-value="0.42">Default</button><button class="secondary" data-value="0.95">High</button></div>
+<div class="measure">Mean signal<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>A unit pulse is high for a fraction d of each cycle. Its average over any full cycle is d.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../beat-pattern/" >Beat Pattern</a><a href="../pulse-width/" aria-current="page">Pulse Width</a><a href="../standing-string/" >Standing String</a><a href="../exponential-echo/" >Exponential Echo</a><a href="../sample-alias/" >Alias Station</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>

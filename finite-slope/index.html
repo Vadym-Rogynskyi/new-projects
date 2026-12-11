@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finite Slope | New Projects</title><meta name="description" content="Compare a secant slope with the derivative of a parabola.">
+<meta property="og:title" content="Finite Slope | New Projects"><meta property="og:description" content="Compare a secant slope with the derivative of a parabola.">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="lab-page" data-lab="finite-slope" data-topic="methods" style="--accent:#9abaff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Numerical methods</a>
+<section class="intro"><h1>Finite Slope</h1><p>Compare a secant slope with the derivative of a parabola.</p></section></div>
+<section class="lab-workbench" aria-label="Comparison plots">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Finite Slope visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Step size<output id="variable-value">0.38</output><input id="variable" type="range" min="0.02" max="1" step="0.01" value="0.38"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.02">Low</button><button class="secondary" data-value="0.38">Default</button><button class="secondary" data-value="1">High</button></div>
+<div class="measure">Slope error<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>For f(x) = x², the forward difference at x = 1 is 2 + h. The true slope is 2, so the error is h.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<nav aria-label="Explore related projects"><a href="../midpoint-area/" >Midpoint Area</a><a href="../trapezoid-area/" >Trapezoid Area</a><a href="../euler-decay/" >Euler Decay</a><a href="../linear-sine/" >Linear Sine</a><a href="../finite-slope/" aria-current="page">Finite Slope</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs"></script></body></html>
