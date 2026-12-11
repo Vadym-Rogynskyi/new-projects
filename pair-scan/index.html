@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pair Scan | New Projects</title><meta name="description" content="Count how quickly all pairwise comparisons grow.">
 <meta property="og:title" content="Pair Scan | New Projects"><meta property="og:description" content="Count how quickly all pairwise comparisons grow.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="pair-scan" data-topic="computing" style="--accent:#afc1ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Computing & information</a>
 <section class="intro"><h1>Pair Scan</h1><p>Count how quickly all pairwise comparisons grow.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>Each item can pair with n − 1 others. Dividing by two accounts for reversed duplicates.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<nav aria-label="Explore related projects"><a href="../binary-search/" >Binary Search Steps</a><a href="../bit-quantization/" >Bit Quantization</a><a href="../run-length/" >Run-Length Compression</a><a href="../prefix-budget/" >Prefix Budget</a><a href="../pair-scan/" aria-current="page">Pair Scan</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../binary-search/" >Binary Search Steps</a><a href="../bit-quantization/" >Bit Quantization</a><a href="../run-length/" >Run-Length Compression</a><a href="../prefix-budget/" >Prefix Budget</a><a href="../pair-scan/" aria-current="page">Pair Scan</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

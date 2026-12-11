@@ -100,3 +100,18 @@ footer{margin:30px auto 0;padding:20px 0 30px;border-top:1px solid var(--line)}
  #search-count{grid-column:1/-1;padding:0}
  .collection-title span{max-width:10ch;text-align:right}
 }
+.catalogue .filters{grid-template-columns:minmax(140px,1.2fr) minmax(140px,1fr) auto auto auto}
+.catalogue .filters .saved-filter{display:flex;align-items:center;gap:.45rem;align-self:end;padding:10px 0;white-space:nowrap}
+.catalogue .filters .saved-filter input{width:auto}
+.catalogue .card[data-saved="true"] h3::before{content:"★ ";color:var(--accent)}
+.catalogue .collection:nth-of-type(3n) .card canvas{background:radial-gradient(ellipse at center,#293950,#172131)}
+.catalogue .collection:nth-of-type(3n + 1) .card canvas{background:radial-gradient(ellipse at center,#263e42,#15232c)}
+.catalogue .card:hover,.catalogue .card:focus-visible{background:color-mix(in srgb,var(--accent) 11%,#0e1c29)}
+.project-tools{margin:18px 0 25px;padding:14px 18px 16px;border-top:1px solid var(--accent);border-bottom:1px solid var(--line);background:#101b2a}
+.project-tools h2{font-size:1.45rem;margin:0 0 12px}
+.tool-actions{display:flex;flex-wrap:wrap;gap:8px}
+.project-tools p{margin:8px 0 0}
+.project-tools p:empty{display:none}
+.project-tools output{color:var(--accent);font-variant-numeric:tabular-nums}
+@media(max-width:850px){.catalogue .filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.catalogue .filters .saved-filter{grid-column:1}.catalogue #search-count{grid-column:3;grid-row:1}}
+@media(max-width:540px){.catalogue .filters{grid-template-columns:1fr 1fr}.catalogue .filters .saved-filter{grid-column:auto}.catalogue #search-count{grid-column:1/-1;grid-row:auto}.catalogue #random-project{justify-self:end}}

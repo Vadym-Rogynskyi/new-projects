@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Space Signal Delay | New Projects</title><meta name="description" content="Estimate the one-way travel time of a radio signal.">
 <meta property="og:title" content="Space Signal Delay | New Projects"><meta property="og:description" content="Estimate the one-way travel time of a radio signal.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="light-delay" data-topic="sky" style="--accent:#b7b6ff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Orbital models</a>
 <section class="intro"><h1>Space Signal Delay</h1><p>Estimate the one-way travel time of a radio signal.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The vacuum speed of light is exactly 299,792.458 km/s. This model assumes a fixed separation and ignores processing delays.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<nav aria-label="Explore related projects"><a href="../orbit-ellipse/" >Orbit Ellipse</a><a href="../orbit-period/" >Orbit Period</a><a href="../orbital-speed/" >Orbital Speed</a><a href="../light-delay/" aria-current="page">Space Signal Delay</a><a href="../inverse-square/" >Inverse-Square Beacon</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../orbit-ellipse/" >Orbit Ellipse</a><a href="../orbit-period/" >Orbit Period</a><a href="../orbital-speed/" >Orbital Speed</a><a href="../light-delay/" aria-current="page">Space Signal Delay</a><a href="../inverse-square/" >Inverse-Square Beacon</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

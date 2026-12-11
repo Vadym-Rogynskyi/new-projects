@@ -1,4 +1,4 @@
-import {collections,labs} from './labs.mjs?v=100';
+import {collections,labs} from './labs.mjs?v=300';
 
 const labById=new Map(labs.map(lab=>[lab[0],lab]));
 const colors=['#97eef2','#e9a1b9','#e4d99a'];
@@ -204,6 +204,7 @@ if(lab){
   if(filter){
     const groups=[...document.querySelectorAll('[data-collection]')];
     const category=get('project-category');
+    const saved=get('saved-only');
     const total=groups.reduce((count,group)=>count+group.querySelectorAll('.card').length,0);
     function apply(){
       const words=filter.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -211,7 +212,7 @@ if(lab){
       for(const group of groups){
         let shown=0;
         for(const card of group.querySelectorAll('.card')){
-          card.hidden=(category.value!=='all'&&group.dataset.collection!==category.value)
+          card.hidden=(saved.checked&&card.dataset.saved!=='true')||(category.value!=='all'&&group.dataset.collection!==category.value)
             ||!words.every(word=>card.textContent.toLowerCase().includes(word));
           if(!card.hidden)shown++;
         }
@@ -221,6 +222,7 @@ if(lab){
       get('search-count').textContent=count+' of '+total+' projects';
       get('no-projects').hidden=count>0;
     }
-    filter.oninput=apply;category.onchange=apply;apply();
+    filter.oninput=apply;category.onchange=apply;saved.onchange=apply;
+    addEventListener('pageshow',apply);apply();
   }
 }

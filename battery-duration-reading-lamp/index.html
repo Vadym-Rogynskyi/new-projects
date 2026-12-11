@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading Lamp | New Projects</title><meta name="description" content="Battery runtime. Usable capacity is 36 Wh.">
+<meta property="og:title" content="Reading Lamp | New Projects"><meta property="og:description" content="Battery runtime. Usable capacity is 36 Wh.">
+<link rel="stylesheet" href="../style.css?v=300"></head>
+<body class="lab-page" data-lab="battery-duration-reading-lamp" data-topic="energy" style="--accent:#ffce78"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Energy & power</a>
+<section class="intro"><h1>Reading Lamp</h1><p>Battery runtime. Usable capacity is 36 Wh.</p></section></div>
+<section class="lab-workbench" aria-label="Power studies">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Reading Lamp visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Load (W)<output id="variable-value">60</output><input id="variable" type="range" min="5" max="250" step="1" value="60"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="5">Low</button><button class="secondary" data-value="60">Default</button><button class="secondary" data-value="250">High</button></div>
+<div class="measure">Runtime (hours)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Runtime is usable energy in watt-hours divided by constant load in watts. Usable capacity is 36 Wh. All inputs are illustrative.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../battery-duration-reading-lamp/" aria-current="page">Reading Lamp</a><a href="../battery-duration-field-recorder/" >Field Recorder</a><a href="../battery-duration-portable-router/" >Portable Router</a><a href="../battery-duration-display-cart/" >Display Cart</a><a href="../battery-duration-sensor-hub/" >Sensor Hub</a><a href="../battery-duration-notebook-station/" >Notebook Station</a><a href="../battery-duration-model-railway/" >Model Railway</a><a href="../battery-duration-interview-kit/" >Interview Kit</a><a href="../battery-duration-mobile-kiosk/" >Mobile Kiosk</a><a href="../battery-duration-weather-station/" >Weather Station</a><a href="../power-loss-bench-lead/" >Bench Lead</a><a href="../power-loss-lighting-cable/" >Lighting Cable</a><a href="../power-loss-test-coil/" >Test Coil</a><a href="../power-loss-control-harness/" >Control Harness</a><a href="../power-loss-heater-connection/" >Heater Connection</a><a href="../power-loss-meter-shunt/" >Meter Shunt</a><a href="../power-loss-motor-lead/" >Motor Lead</a><a href="../power-loss-relay-harness/" >Relay Harness</a><a href="../power-loss-lab-load/" >Lab Load</a><a href="../power-loss-speaker-cable/" >Speaker Cable</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Beam Depth | New Projects</title><meta name="description" content="Compare rectangular beams of equal width and different depths.">
 <meta property="og:title" content="Beam Depth | New Projects"><meta property="og:description" content="Compare rectangular beams of equal width and different depths.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="beam-depth" data-topic="materials" style="--accent:#e8aab0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Materials & structures</a>
 <section class="intro"><h1>Beam Depth</h1><p>Compare rectangular beams of equal width and different depths.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>A rectangle has I = bh³/12 about its centroidal axis parallel to the width. At fixed width the relative second moment is the depth ratio cubed.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<nav aria-label="Explore related projects"><a href="../cantilever/" >Cantilever Profile</a><a href="../beam-depth/" aria-current="page">Beam Depth</a><a href="../spring-pair/" >Spring Pair</a><a href="../expansion-strip/" >Expansion Strip</a><a href="../elastic-energy/" >Elastic Energy</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../cantilever/" >Cantilever Profile</a><a href="../beam-depth/" aria-current="page">Beam Depth</a><a href="../spring-pair/" >Spring Pair</a><a href="../expansion-strip/" >Expansion Strip</a><a href="../elastic-energy/" >Elastic Energy</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

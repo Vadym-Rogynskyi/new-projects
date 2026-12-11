@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stone Corridor | New Projects</title><meta name="description" content="Echo timing. The reflecting surface is 24 m away.">
+<meta property="og:title" content="Stone Corridor | New Projects"><meta property="og:description" content="Echo timing. The reflecting surface is 24 m away.">
+<link rel="stylesheet" href="../style.css?v=300"></head>
+<body class="lab-page" data-lab="room-echo-stone-corridor" data-topic="audio" style="--accent:#8de4de"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Acoustics & listening</a>
+<section class="intro"><h1>Stone Corridor</h1><p>Echo timing. The reflecting surface is 24 m away.</p></section></div>
+<section class="lab-workbench" aria-label="Acoustic plots">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Stone Corridor visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Temperature (°C)<output id="variable-value">20</output><input id="variable" type="range" min="-10" max="35" step="1" value="20"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="-10">Low</button><button class="secondary" data-value="20">Default</button><button class="secondary" data-value="35">High</button></div>
+<div class="measure">Return delay (ms)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>The sound travels to the reflecting wall and back. In this simplified dry-air model, sound speed is 331.3 + 0.606T meters per second. The reflecting surface is 24 m away. All inputs are illustrative.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../room-echo-practice-booth/" >Practice Booth</a><a href="../room-echo-recording-room/" >Recording Room</a><a href="../room-echo-court-gallery/" >Court Gallery</a><a href="../room-echo-music-hall/" >Music Hall</a><a href="../room-echo-school-atrium/" >School Atrium</a><a href="../room-echo-empty-warehouse/" >Empty Warehouse</a><a href="../room-echo-stone-corridor/" aria-current="page">Stone Corridor</a><a href="../room-echo-rail-platform/" >Rail Platform</a><a href="../room-echo-quarry-wall/" >Quarry Wall</a><a href="../room-echo-across-the-canyon/" >Across the Canyon</a><a href="../plucked-scale-bass-c/" >Bass C</a><a href="../plucked-scale-low-guitar-e/" >Low Guitar E</a><a href="../plucked-scale-cello-g/" >Cello G</a><a href="../plucked-scale-concert-a-below-middle-c/" >Concert A Below Middle C</a><a href="../plucked-scale-middle-c-string/" >Middle C String</a><a href="../plucked-scale-viola-d/" >Viola D</a><a href="../plucked-scale-high-guitar-e/" >High Guitar E</a><a href="../plucked-scale-concert-a-string/" >Concert A String</a><a href="../plucked-scale-upper-octave-c/" >Upper Octave C</a><a href="../plucked-scale-upper-octave-e/" >Upper Octave E</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

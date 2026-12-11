@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Waiting Time | New Projects</title><meta name="description" content="Compare exponential survival curves at different rates.">
 <meta property="og:title" content="Waiting Time | New Projects"><meta property="og:description" content="Compare exponential survival curves at different rates.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="waiting-time" data-topic="chance" style="--accent:#e5cb75"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Probability & chance</a>
 <section class="intro"><h1>Waiting Time</h1><p>Compare exponential survival curves at different rates.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>Under a constant arrival rate, P(T > t) = e^(−λt). The median is ln(2)/λ.</p></div><div><p>Interactive model using the assumptions shown here.</p><p><a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda3667.htm">NIST Engineering Statistics Handbook</a></p></div></section>
-<nav aria-label="Explore related projects"><a href="../coin-count/" >Coin Count</a><a href="../arrival-count/" >Arrival Count</a><a href="../waiting-time/" aria-current="page">Waiting Time</a><a href="../first-hit/" >First Hit</a><a href="../biased-die/" >Weighted Die</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../coin-count/" >Coin Count</a><a href="../arrival-count/" >Arrival Count</a><a href="../waiting-time/" aria-current="page">Waiting Time</a><a href="../first-hit/" >First Hit</a><a href="../biased-die/" >Weighted Die</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

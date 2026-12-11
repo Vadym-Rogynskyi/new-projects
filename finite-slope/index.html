@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Finite Slope | New Projects</title><meta name="description" content="Compare a secant slope with the derivative of a parabola.">
 <meta property="og:title" content="Finite Slope | New Projects"><meta property="og:description" content="Compare a secant slope with the derivative of a parabola.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="finite-slope" data-topic="methods" style="--accent:#9abaff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Numerical methods</a>
 <section class="intro"><h1>Finite Slope</h1><p>Compare a secant slope with the derivative of a parabola.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>For f(x) = x², the forward difference at x = 1 is 2 + h. The true slope is 2, so the error is h.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<nav aria-label="Explore related projects"><a href="../midpoint-area/" >Midpoint Area</a><a href="../trapezoid-area/" >Trapezoid Area</a><a href="../euler-decay/" >Euler Decay</a><a href="../linear-sine/" >Linear Sine</a><a href="../finite-slope/" aria-current="page">Finite Slope</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../midpoint-area/" >Midpoint Area</a><a href="../trapezoid-area/" >Trapezoid Area</a><a href="../euler-decay/" >Euler Decay</a><a href="../linear-sine/" >Linear Sine</a><a href="../finite-slope/" aria-current="page">Finite Slope</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

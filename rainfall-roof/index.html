@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rainfall on a Roof | New Projects</title><meta name="description" content="Turn rainfall depth into collected water volume.">
 <meta property="og:title" content="Rainfall on a Roof | New Projects"><meta property="og:description" content="Turn rainfall depth into collected water volume.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="rainfall-roof" data-topic="water" style="--accent:#87dcd0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Water & terrain</a>
 <section class="intro"><h1>Rainfall on a Roof</h1><p>Turn rainfall depth into collected water volume.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The roof area is 80 m² and 80% of the rain is collected. One millimeter of rain on one square meter yields one liter before losses.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<nav aria-label="Explore related projects"><a href="../reservoir-balance/" >Reservoir Balance</a><a href="../rainfall-roof/" aria-current="page">Rainfall on a Roof</a><a href="../contour-basin/" >Contour Basin</a><a href="../river-crossing/" >River Crossing</a><a href="../slope-run/" >Slope and Run</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../reservoir-balance/" >Reservoir Balance</a><a href="../rainfall-roof/" aria-current="page">Rainfall on a Roof</a><a href="../contour-basin/" >Contour Basin</a><a href="../river-crossing/" >River Crossing</a><a href="../slope-run/" >Slope and Run</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

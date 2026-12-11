@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Geneva Drive | New Projects</title><meta name="description" content="See one continuous turn become a quarter-turn and a dwell.">
 <meta property="og:title" content="Geneva Drive | New Projects"><meta property="og:description" content="See one continuous turn become a quarter-turn and a dwell.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body data-exhibit="geneva" style="--accent:#afafff"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><section class="intro"><h1>Geneva Drive</h1><p>See one continuous turn become a quarter-turn and a dwell.</p></section>
 <section class="station" aria-label="Interactive mechanism">
@@ -17,5 +17,11 @@
 <div class="limits">Cycle range <output id="bounds"></output></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>A four-slot external Geneva drive advances 90° per turn. At the engagement boundaries of ±45°, the pin moves tangent to the slot direction and the wheel speed falls to zero. The locking disc is omitted.</p></div><div><p>Idealized geometry. The symbol u denotes a model length unit.</p><p><a href="https://www.cs.cmu.edu/~rapidproto/mechanisms/">Carnegie Mellon University reference</a></p></div></section>
-<nav aria-label="Other mechanisms"><a href="../slider-crank/" >Slider Crank</a><a href="../scotch-yoke/" >Scotch Yoke</a><a href="../four-bar/" >Four-Bar Linkage</a><a href="../geneva/" aria-current="page">Geneva Drive</a><a href="../trammel/" >Elliptic Trammel</a><a href="../quick-return/" >Quick Return</a><a href="../rack/" >Rack and Pinion</a><a href="../cam/" >Cam and Follower</a><a href="../tusi/" >Tusi Couple</a><a href="../belt/" >Belt and Pulleys</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../app.mjs"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Other mechanisms"><a href="../slider-crank/" >Slider Crank</a><a href="../scotch-yoke/" >Scotch Yoke</a><a href="../four-bar/" >Four-Bar Linkage</a><a href="../geneva/" aria-current="page">Geneva Drive</a><a href="../trammel/" >Elliptic Trammel</a><a href="../quick-return/" >Quick Return</a><a href="../rack/" >Rack and Pinion</a><a href="../cam/" >Cam and Follower</a><a href="../tusi/" >Tusi Couple</a><a href="../belt/" >Belt and Pulleys</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../app.mjs"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Split Palette | New Projects</title><meta name="description" content="Spread the hues around a complementary color.">
 <meta property="og:title" content="Split Palette | New Projects"><meta property="og:description" content="Spread the hues around a complementary color.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="split-palette" data-topic="color" style="--accent:#f7a6c0"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Color & perception</a>
 <section class="intro"><h1>Split Palette</h1><p>Spread the hues around a complementary color.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>Starting from base hue 38°, accents are placed at 218° minus the offset and 218° plus the offset.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<nav aria-label="Explore related projects"><a href="../hue-wheel/" >Hue Wheel</a><a href="../split-palette/" aria-current="page">Split Palette</a><a href="../lightness-ramp/" >Lightness Ramp</a><a href="../chroma-ramp/" >Saturation Ramp</a><a href="../hue-steps/" >Hue Steps</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../hue-wheel/" >Hue Wheel</a><a href="../split-palette/" aria-current="page">Split Palette</a><a href="../lightness-ramp/" >Lightness Ramp</a><a href="../chroma-ramp/" >Saturation Ramp</a><a href="../hue-steps/" >Hue Steps</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

@@ -6,11 +6,18 @@ const structure=(title,desc,prefix,body,content,scripts=['app.mjs'])=>`<!doctype
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title} | New Projects</title><meta name="description" content="${desc}">
 <meta property="og:title" content="${title} | New Projects"><meta property="og:description" content="${desc}">
-<link rel="stylesheet" href="${prefix}style.css"></head>
+<link rel="stylesheet" href="${prefix}style.css?v=300"></head>
 <body ${body}><header><a class="brand" href="${prefix}index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="${prefix}index.html#exhibits">All exhibits</a></header>
 <main>${content}</main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
 ${scripts.map(script=>`<script type="module" src="${prefix}${script}"></script>`).join('')}</body></html>`;
 
+const projectTools=`<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section>`;
 const card=(id,title,desc,attr,color)=>`<a class="card" style="--accent:${color}" href="${id}/"><canvas ${attr}="${id}" aria-hidden="true"></canvas><div><h3>${title}</h3><p>${desc}</p></div></a>`;
 const section=(id,title,color,format,cards)=>`<section class="collection" data-collection="${id}" style="--accent:${color}">
 <div class="collection-title"><h2>${title}</h2><span>${format}</span></div><div class="gallery">${cards}</div></section>`;
@@ -25,8 +32,8 @@ const count=exhibits.length+labs.length;
 const description=`Explore ${count} interactive projects across science, design and business.`;
 writeFileSync('index.html',structure('Project Gallery',description,'','class="catalogue"',`<section class="home-hero"><div><h1>New Projects</h1><p>${description} Change a variable, run an experiment, and see what happens.</p><a class="cta" href="#exhibits">Explore ${count} projects</a></div>
 <div class="hero-installation" aria-hidden="true"><canvas class="hero-primary" data-model="four-bar"></canvas><canvas class="hero-field" data-lab-preview="two-source-field"></canvas><canvas class="hero-hues" data-lab-preview="hue-steps"></canvas></div></section>
-<section id="exhibits"><div class="filters"><label>Find a project<input id="project-search" type="search" placeholder="Search projects"></label><label>Topic<select id="project-category"><option value="all">All topics</option>${options}</select></label><output id="search-count" role="status">${count} of ${count} projects</output></div>
-<p id="no-projects" hidden>No projects match. Try a different search or topic.</p>${gallery}</section>`,['app.mjs','lab-view.mjs?v=100']));
+<section id="exhibits"><div class="filters"><label>Find a project<input id="project-search" type="search" placeholder="Search projects"></label><label>Topic<select id="project-category"><option value="all">All topics</option>${options}</select></label><output id="search-count" role="status">${count} of ${count} projects</output><label class="saved-filter"><input id="saved-only" type="checkbox"> Saved only</label><button id="random-project" class="secondary">Surprise me</button></div>
+<p id="no-projects" hidden>No projects match. Try a different search or topic.</p>${gallery}</section>`,['project-tools.mjs?v=300','app.mjs','lab-view.mjs?v=300']));
 
 for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exhibits){
   const navigation=exhibits.map(([slug,name])=>`<a href="../${slug}/" ${slug===id?'aria-current="page"':''}>${name}</a>`).join('');
@@ -46,9 +53,9 @@ for(const [id,title,desc,control,initial,min,max,metric,unit,color,notes] of exh
 <div class="limits">Cycle range <output id="bounds"></output></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>${notes}</p></div><div><p>Idealized geometry. The symbol u denotes a model length unit.</p><p>${source}</p></div></section>
-<nav aria-label="Other mechanisms">${navigation}</nav>`;
+${projectTools}<nav aria-label="Other mechanisms">${navigation}</nav>`;
   mkdirSync(id,{recursive:true});
-  writeFileSync(id+'/index.html',structure(title,desc,'../',`data-exhibit="${id}" style="--accent:${color}"`,content));
+  writeFileSync(id+'/index.html',structure(title,desc,'../',`data-exhibit="${id}" style="--accent:${color}"`,content,['app.mjs','project-tools.mjs?v=300']));
 }
 
 for(const [id,title,category,description,setting,min,max,step,initial,metric,notes] of labs){
@@ -67,7 +74,7 @@ for(const [id,title,category,description,setting,min,max,step,initial,metric,not
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>${notes}</p></div><div><p>${category==='business'?'Illustrative scenario with invented inputs.':'Interactive model using the assumptions shown here.'}</p>${source?`<p><a href="${source[1]}">${source[0]}</a></p>`:''}</div></section>
-<nav aria-label="Explore related projects">${navigation}</nav>`;
+${projectTools}<nav aria-label="Explore related projects">${navigation}</nav>`;
   mkdirSync(id,{recursive:true});
-  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,['lab-view.mjs?v=100']));
+  writeFileSync(id+'/index.html',structure(title,description,'../',`class="lab-page" data-lab="${id}" data-topic="${category}" style="--accent:${color}"`,content,['lab-view.mjs?v=300','project-tools.mjs?v=300']));
 }

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six Channel Rack | New Projects</title><meta name="description" content="Redundant systems. The example has 6 interchangeable units.">
+<meta property="og:title" content="Six Channel Rack | New Projects"><meta property="og:description" content="Redundant systems. The example has 6 interchangeable units.">
+<link rel="stylesheet" href="../style.css?v=300"></head>
+<body class="lab-page" data-lab="parallel-resilience-six-channel-rack" data-topic="testing" style="--accent:#c9dc86"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Quality & reliability</a>
+<section class="intro"><h1>Six Channel Rack</h1><p>Redundant systems. The example has 6 interchangeable units.</p></section></div>
+<section class="lab-workbench" aria-label="Reliability charts">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Six Channel Rack visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Unit availability<output id="variable-value">0.85</output><input id="variable" type="range" min="0.45" max="0.99" step="0.01" value="0.85"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="0.45">Low</button><button class="secondary" data-value="0.85">Default</button><button class="secondary" data-value="0.99">High</button></div>
+<div class="measure">At least one unit works<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Independent units all share the selected availability. The system is available unless every unit is unavailable. The example has 6 interchangeable units. All inputs are illustrative.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../parallel-resilience-dual-sensor/" >Dual Sensor</a><a href="../parallel-resilience-triple-fan-bank/" >Triple Fan Bank</a><a href="../parallel-resilience-four-pump-rack/" >Four-Pump Rack</a><a href="../parallel-resilience-five-relay-bank/" >Five Relay Bank</a><a href="../parallel-resilience-six-channel-rack/" aria-current="page">Six Channel Rack</a><a href="../parallel-resilience-seven-antenna-array/" >Seven-Antenna Array</a><a href="../parallel-resilience-eight-link-cluster/" >Eight Link Cluster</a><a href="../parallel-resilience-nine-probe-array/" >Nine Probe Array</a><a href="../parallel-resilience-ten-beacon-cluster/" >Ten Beacon Cluster</a><a href="../parallel-resilience-twelve-module-cluster/" >Twelve Module Cluster</a><a href="../inspection-coverage-single-scratch/" >Single Scratch</a><a href="../inspection-coverage-two-bad-labels/" >Two Bad Labels</a><a href="../inspection-coverage-fastener-trio/" >Fastener Trio</a><a href="../inspection-coverage-four-bent-pins/" >Four Bent Pins</a><a href="../inspection-coverage-ink-test-lot/" >Ink Test Lot</a><a href="../inspection-coverage-screened-panel-lot/" >Screened Panel Lot</a><a href="../inspection-coverage-cap-seal-lot/" >Cap Seal Lot</a><a href="../inspection-coverage-eight-fiber-faults/" >Eight Fiber Faults</a><a href="../inspection-coverage-ten-misprints/" >Ten Misprints</a><a href="../inspection-coverage-twelve-voids/" >Twelve Voids</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

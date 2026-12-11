@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tusi Couple | New Projects</title><meta name="description" content="Trace a straight line with two rolling circles.">
 <meta property="og:title" content="Tusi Couple | New Projects"><meta property="og:description" content="Trace a straight line with two rolling circles.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body data-exhibit="tusi" style="--accent:#9ce1cd"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><section class="intro"><h1>Tusi Couple</h1><p>Trace a straight line with two rolling circles.</p></section>
 <section class="station" aria-label="Interactive mechanism">
@@ -17,5 +17,11 @@
 <div class="limits">Cycle range <output id="bounds"></output></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>A circle half the radius of the fixed ring rolls inside it. A point on the inner circumference contributes a counter-rotating vector of equal length, canceling vertical motion.</p></div><div><p>Idealized geometry. The symbol u denotes a model length unit.</p><p><a href="https://mechanicalnotebook.com/mechanisms.html">Mechanical Notebook reference</a></p></div></section>
-<nav aria-label="Other mechanisms"><a href="../slider-crank/" >Slider Crank</a><a href="../scotch-yoke/" >Scotch Yoke</a><a href="../four-bar/" >Four-Bar Linkage</a><a href="../geneva/" >Geneva Drive</a><a href="../trammel/" >Elliptic Trammel</a><a href="../quick-return/" >Quick Return</a><a href="../rack/" >Rack and Pinion</a><a href="../cam/" >Cam and Follower</a><a href="../tusi/" aria-current="page">Tusi Couple</a><a href="../belt/" >Belt and Pulleys</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../app.mjs"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Other mechanisms"><a href="../slider-crank/" >Slider Crank</a><a href="../scotch-yoke/" >Scotch Yoke</a><a href="../four-bar/" >Four-Bar Linkage</a><a href="../geneva/" >Geneva Drive</a><a href="../trammel/" >Elliptic Trammel</a><a href="../quick-return/" >Quick Return</a><a href="../rack/" >Rack and Pinion</a><a href="../cam/" >Cam and Follower</a><a href="../tusi/" aria-current="page">Tusi Couple</a><a href="../belt/" >Belt and Pulleys</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../app.mjs"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

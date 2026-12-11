@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tangent Glide | New Projects</title><meta name="description" content="Slide a tangent along a cubic curve.">
 <meta property="og:title" content="Tangent Glide | New Projects"><meta property="og:description" content="Slide a tangent along a cubic curve.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="tangent-glide" data-topic="calculus" style="--accent:#b4e1a1"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Calculus in motion</a>
 <section class="intro"><h1>Tangent Glide</h1><p>Slide a tangent along a cubic curve.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>The function x³ − x has slope 3x² − 1. The colored line passes through the selected point with that slope.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<nav aria-label="Explore related projects"><a href="../tangent-glide/" aria-current="page">Tangent Glide</a><a href="../area-balance/" >Signed Area</a><a href="../logistic-inflection/" >Logistic Inflection</a><a href="../oscillator-phase/" >Oscillator Phase</a><a href="../harmonic-sum/" >Harmonic Sum</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../tangent-glide/" aria-current="page">Tangent Glide</a><a href="../area-balance/" >Signed Area</a><a href="../logistic-inflection/" >Logistic Inflection</a><a href="../oscillator-phase/" >Oscillator Phase</a><a href="../harmonic-sum/" >Harmonic Sum</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

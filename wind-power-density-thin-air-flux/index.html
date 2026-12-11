@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thin Air Flux | New Projects</title><meta name="description" content="Wind energy flux. The assumed air density is 0.72 kg/m³.">
+<meta property="og:title" content="Thin Air Flux | New Projects"><meta property="og:description" content="Wind energy flux. The assumed air density is 0.72 kg/m³.">
+<link rel="stylesheet" href="../style.css?v=300"></head>
+<body class="lab-page" data-lab="wind-power-density-thin-air-flux" data-topic="weather" style="--accent:#a4dbc2"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
+<main><div class="lab-heading"><a href="../#exhibits">Atmosphere & climate</a>
+<section class="intro"><h1>Thin Air Flux</h1><p>Wind energy flux. The assumed air density is 0.72 kg/m³.</p></section></div>
+<section class="lab-workbench" aria-label="Idealized atmospheric models">
+<div class="lab-visual"><canvas id="visual" role="img" aria-label="Thin Air Flux visualization"></canvas></div>
+<div class="panel lab-panel">
+<label class="control" for="variable">Wind speed (m/s)<output id="variable-value">9</output><input id="variable" type="range" min="1" max="22" step="0.5" value="9"></label>
+<div class="preset" aria-label="Preset settings"><button class="secondary" data-value="1">Low</button><button class="secondary" data-value="9">Default</button><button class="secondary" data-value="22">High</button></div>
+<div class="measure">Available flux (W/m²)<output id="lab-result" aria-live="off"></output></div>
+<div class="controls"><button id="sweep">Run sweep</button><button id="reset-lab" class="secondary">Reset</button></div>
+<button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
+</div></section>
+<section class="notes"><div><h2>How it works</h2><p>Ideal wind kinetic energy flux is ρv³/2. This describes airflow through a unit area before losses or turbine extraction. The assumed air density is 0.72 kg/m³. All inputs are illustrative.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../temperature-profile-cool-dawn-profile/" >Cool Dawn Profile</a><a href="../temperature-profile-autumn-profile/" >Autumn Profile</a><a href="../temperature-profile-valley-morning-profile/" >Valley Morning Profile</a><a href="../temperature-profile-coastal-profile/" >Coastal Profile</a><a href="../temperature-profile-cloudy-lowland-profile/" >Cloudy Lowland Profile</a><a href="../temperature-profile-mild-spring-profile/" >Mild Spring Profile</a><a href="../temperature-profile-plateau-profile/" >Plateau Profile</a><a href="../temperature-profile-dry-afternoon-profile/" >Dry Afternoon Profile</a><a href="../temperature-profile-hot-valley-profile/" >Hot Valley Profile</a><a href="../temperature-profile-heatwave-profile/" >Heatwave Profile</a><a href="../wind-power-density-thin-air-flux/" aria-current="page">Thin Air Flux</a><a href="../wind-power-density-high-steppe-flux/" >High Steppe Flux</a><a href="../wind-power-density-upland-flux/" >Upland Flux</a><a href="../wind-power-density-dry-ridge-flux/" >Dry Ridge Flux</a><a href="../wind-power-density-foothill-flux/" >Foothill Flux</a><a href="../wind-power-density-warm-meadow-flux/" >Warm Meadow Flux</a><a href="../wind-power-density-coastal-plain-flux/" >Coastal Plain Flux</a><a href="../wind-power-density-standard-density-flux/" >Standard Density Flux</a><a href="../wind-power-density-cool-shore-flux/" >Cool Shore Flux</a><a href="../wind-power-density-dense-winter-air-flux/" >Dense Winter Air Flux</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>

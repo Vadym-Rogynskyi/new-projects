@@ -1,3 +1,4 @@
+import {scenarioTopics,scenarioLabs} from './scenarios.mjs';
 import {newCollections,newLabs} from './expansions.mjs';
 const {sin,cos,exp,sqrt,abs,PI,log,floor}=Math;
 const tau=2*PI;
@@ -11,6 +12,7 @@ const total=values=>values.reduce((a,b)=>a+b,0);
 
 export const collections = {
   ...newCollections,
+  ...scenarioTopics,
   signals:['Signal & sound','#7edbd7','Waveforms'],
   fields:['Fields & surfaces','#f6ad75','Heatmaps'],
   geometry:['Geometry & curves','#c5a8ff','Parametric drawings'],
@@ -70,7 +72,8 @@ export const labs = [
  ['capacity-mix','Capacity Mix','business','Estimate throughput when two process stages have different capacities.','Stage A capacity (units/h)',20,160,1,70,'Line throughput (units/h)','Stage B runs at 85 units per hour. With a steady supply of work, the slower stage sets the line throughput.',k=>bars(Math.min(k,85),[k,85,Math.min(k,85)],0,['Stage A','Stage B','Line'])],
  ['return-pressure','Return Pressure','business','Explore how returns change retained orders.','Return rate (%)',0,50,1,14,'Orders kept from 250','The model applies one constant return percentage to every order volume. The readout shows the resulting expected number kept out of 250 orders.',k=>curve(250*(1-k/100),profile(0,500,x=>x*(1-k/100)),[[0,0],[500,500]])],
  ['funnel-lab','Funnel Lab','business','Trace the effect of checkout completion on the whole funnel.','Checkout completion (%)',10,100,1,62,'Purchases per 1,000 visits','Of 1,000 visits, 40% view an item and 25% of those start checkout. A configurable share of those sessions becomes a purchase.',k=>bars(k,[1000,400,100,k],0,['Visits','Item views','Checkouts','Purchases'])],
- ...newLabs
+ ...newLabs,
+ ...scenarioLabs
 ];
 
 function network(value,edges,highlight){return {value,edges,highlight};}

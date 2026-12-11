@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Two-Lane Work | New Projects</title><meta name="description" content="Balance a workload between two equally fast stations.">
 <meta property="og:title" content="Two-Lane Work | New Projects"><meta property="og:description" content="Balance a workload between two equally fast stations.">
-<link rel="stylesheet" href="../style.css"></head>
+<link rel="stylesheet" href="../style.css?v=300"></head>
 <body class="lab-page" data-lab="two-lane-work" data-topic="work" style="--accent:#f1a8c5"><header><a class="brand" href="../index.html"><span aria-hidden="true">◈</span>New Projects</a><a href="../index.html#exhibits">All exhibits</a></header>
 <main><div class="lab-heading"><a href="../#exhibits">Work & scheduling</a>
 <section class="intro"><h1>Two-Lane Work</h1><p>Balance a workload between two equally fast stations.</p></section></div>
@@ -16,5 +16,11 @@
 <button id="share-setting" class="secondary">Share this setting</button><input id="share-url" type="url" aria-label="Shareable setting link" readonly hidden><div id="lab-status" role="status"></div>
 </div></section>
 <section class="notes"><div><h2>How it works</h2><p>Forty identical jobs each take three minutes. Both stations start at the same time. The slower-to-finish assignment determines completion time.</p></div><div><p>Interactive model using the assumptions shown here.</p></div></section>
-<nav aria-label="Explore related projects"><a href="../batch-switch/" >Batch Switch</a><a href="../calendar-buffer/" >Calendar Buffer</a><a href="../two-lane-work/" aria-current="page">Two-Lane Work</a><a href="../review-sampling/" >Review Sampling</a><a href="../handoff-delay/" >Handoff Delay</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
-<script type="module" src="../lab-view.mjs?v=100"></script></body></html>
+<section class="project-tools" aria-labelledby="project-tools-title">
+<h2 id="project-tools-title">Save and compare</h2><div class="tool-actions">
+<button class="secondary" id="save-project" aria-pressed="false">Save project</button>
+<button class="secondary" id="capture-baseline">Pin current result</button>
+<button class="secondary" id="export-sweep">Download sweep CSV</button>
+</div><p id="baseline-details" hidden>Pinned output <output id="baseline-value"></output> · Change from pinned output <output id="baseline-diff"></output></p>
+<p id="project-tool-status" role="status"></p></section><nav aria-label="Explore related projects"><a href="../batch-switch/" >Batch Switch</a><a href="../calendar-buffer/" >Calendar Buffer</a><a href="../two-lane-work/" aria-current="page">Two-Lane Work</a><a href="../review-sampling/" >Review Sampling</a><a href="../handoff-delay/" >Handoff Delay</a></nav></main><footer>Designed by Vadym Rogynskyi · Interactive studies in science, design and business</footer>
+<script type="module" src="../lab-view.mjs?v=300"></script><script type="module" src="../project-tools.mjs?v=300"></script></body></html>
